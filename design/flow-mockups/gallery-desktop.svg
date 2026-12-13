@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1040" viewBox="0 0 1440 1040" role="img" aria-labelledby="title">
+<title id="title">Khách — Phòng đồ thị công khai — Desktop</title>
+<g font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="1440" height="1040" rx="0" fill="#F5F7FB"/>
+<rect x="48" y="36" width="36" height="36" rx="10" fill="#4338CA"/>
+<text x="57" y="62" font-size="27" fill="#FFFFFF" font-weight="600">∫</text>
+<text x="96" y="60" font-size="21" fill="#17243B" font-weight="700">CalculusLab</text>
+<rect x="0" y="104" width="416" height="936" rx="0" fill="#EEEDFD"/>
+<text x="48" y="210" font-size="30" fill="#4338CA" font-weight="700">Toán học trở nên</text>
+<text x="48" y="254" font-size="30" fill="#4338CA" font-weight="700">dễ hình dung hơn.</text>
+<text x="48" y="310" font-size="17" fill="#5D6B82" font-weight="400">Đồ thị tương tác.</text>
+<text x="48" y="348" font-size="17" fill="#5D6B82" font-weight="400">Lời giải từng bước.</text>
+<text x="48" y="386" font-size="17" fill="#5D6B82" font-weight="400">Theo dõi tiến bộ của bạn.</text>
+<text x="464" y="146" font-size="28" fill="#17243B" font-weight="700">Phòng đồ thị công khai</text>
+<rect x="464" y="184" width="704" height="256" rx="14" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="484" y="220" font-size="20" fill="#17243B" font-weight="700">Bộ lọc chủ đề đồ thị</text>
+<text x="484" y="252" font-size="13" fill="#5D6B82" font-weight="600">Tìm đồ thị</text>
+<rect x="484" y="264" width="664" height="44" rx="8" fill="white" stroke="#DFE5EF"/>
+<text x="496" y="292" font-size="14" fill="#17243B" font-weight="400">Tiếp tuyến / Riemann / Green</text>
+<text x="484" y="340" font-size="13" fill="#5D6B82" font-weight="600">Chủ đề</text>
+<rect x="484" y="352" width="664" height="44" rx="8" fill="white" stroke="#DFE5EF"/>
+<text x="496" y="380" font-size="14" fill="#17243B" font-weight="400">Tất cả chủ đề</text>
+<rect x="464" y="464" width="704" height="377" rx="14" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="484" y="500" font-size="20" fill="#17243B" font-weight="700">6 mô hình trực quan mẫu</text>
+<rect x="484" y="522" width="190" height="28" rx="14" fill="#EEEDFD"/>
+<text x="496" y="541" font-size="12" fill="#4338CA" font-weight="600">8 chế độ Canvas 2D</text>
+<text x="484" y="568" font-size="14" fill="#5D6B82" font-weight="400">• Tiếp tuyến &amp; Cát tuyến f(x) = x² tại a = 1 (y = 2x − 1).</text>
+<text x="484" y="598" font-size="14" fill="#5D6B82" font-weight="400">• Tổng Riemann trung điểm xấp xỉ ∫[0..1] x² dx = 1/3.</text>
+<text x="484" y="628" font-size="14" fill="#5D6B82" font-weight="400">• Đường hoa hồng cực r = a·sin(2θ) &amp; Bản đồ đường mức Mặt yên ngựa z = x² −</text>
+<text x="484" y="653" font-size="14" fill="#5D6B82" font-weight="400">y².</text>
+<text x="484" y="683" font-size="14" fill="#5D6B82" font-weight="400">• Đổi thứ tự quét miền D &amp; Trường vectơ xoáy F = (−y, x).</text>
+<rect x="484" y="709" width="664" height="44" rx="8" fill="#4338CA"/>
+<text x="500" y="737" font-size="14" fill="#FFFFFF" font-weight="600">Mở học bài tương tác</text>
+<rect x="484" y="767" width="664" height="44" rx="8" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="500" y="795" font-size="14" fill="#17243B" font-weight="600">Về khóa học</text>
+</g>
+</svg>
