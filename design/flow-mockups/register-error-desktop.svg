@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1040" viewBox="0 0 1440 1040" role="img" aria-labelledby="title">
+<title id="title">Khách — Kiểm tra thông tin đăng ký — Desktop</title>
+<g font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="1440" height="1040" rx="0" fill="#F5F7FB"/>
+<rect x="48" y="36" width="36" height="36" rx="10" fill="#4338CA"/>
+<text x="57" y="62" font-size="27" fill="#FFFFFF" font-weight="600">∫</text>
+<text x="96" y="60" font-size="21" fill="#17243B" font-weight="700">CalculusLab</text>
+<rect x="0" y="104" width="416" height="936" rx="0" fill="#EEEDFD"/>
+<text x="48" y="210" font-size="30" fill="#4338CA" font-weight="700">Toán học trở nên</text>
+<text x="48" y="254" font-size="30" fill="#4338CA" font-weight="700">dễ hình dung hơn.</text>
+<text x="48" y="310" font-size="17" fill="#5D6B82" font-weight="400">Đồ thị tương tác.</text>
+<text x="48" y="348" font-size="17" fill="#5D6B82" font-weight="400">Lời giải từng bước.</text>
+<text x="48" y="386" font-size="17" fill="#5D6B82" font-weight="400">Theo dõi tiến bộ của bạn.</text>
+<text x="464" y="146" font-size="28" fill="#17243B" font-weight="700">Kiểm tra thông tin đăng ký</text>
+<rect x="464" y="184" width="704" height="498" rx="14" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="484" y="220" font-size="20" fill="#17243B" font-weight="700">Thông tin chưa hợp lệ</text>
+<rect x="484" y="242" width="190" height="28" rx="14" fill="#FFF0F1"/>
+<text x="496" y="261" font-size="12" fill="#B42336" font-weight="600">Cần chỉnh sửa</text>
+<text x="484" y="288" font-size="14" fill="#5D6B82" font-weight="400">Email chưa đúng định dạng.</text>
+<text x="484" y="318" font-size="14" fill="#5D6B82" font-weight="400">Hai mật khẩu chưa khớp.</text>
+<text x="484" y="348" font-size="13" fill="#5D6B82" font-weight="600">Email *</text>
+<rect x="484" y="360" width="664" height="44" rx="8" fill="white" stroke="#B42336"/>
+<text x="496" y="388" font-size="14" fill="#17243B" font-weight="400">sv.demo@</text>
+<text x="484" y="436" font-size="13" fill="#5D6B82" font-weight="600">Mật khẩu *</text>
+<rect x="484" y="448" width="664" height="44" rx="8" fill="white" stroke="#B42336"/>
+<text x="496" y="476" font-size="14" fill="#17243B" font-weight="400">••••••••</text>
+<text x="484" y="524" font-size="13" fill="#5D6B82" font-weight="600">Nhập lại mật khẩu *</text>
+<rect x="484" y="536" width="664" height="44" rx="8" fill="white" stroke="#B42336"/>
+<text x="496" y="564" font-size="14" fill="#17243B" font-weight="400">•••••</text>
+<rect x="484" y="608" width="664" height="44" rx="8" fill="#4338CA"/>
+<text x="500" y="636" font-size="14" fill="#FFFFFF" font-weight="600">Sửa thông tin</text>
+</g>
+</svg>

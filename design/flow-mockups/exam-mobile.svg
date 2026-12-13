@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="1040" viewBox="0 0 390 1040" role="img" aria-labelledby="title">
+<title id="title">Sinh viên — Làm đề kiểm tra giữa kỳ — Mobile</title>
+<g font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="390" height="1040" rx="0" fill="#F5F7FB"/>
+<rect x="0" y="0" width="390" height="80" rx="0" fill="#FFFFFF"/>
+<rect x="20" y="20" width="36" height="36" rx="10" fill="#4338CA"/>
+<text x="29" y="46" font-size="27" fill="#FFFFFF" font-weight="600">∫</text>
+<text x="68" y="44" font-size="21" fill="#17243B" font-weight="700">CalculusLab</text>
+<text x="327" y="48" font-size="13" fill="#4338CA" font-weight="600">Menu</text>
+<text x="20" y="112" font-size="12" fill="#5D6B82" font-weight="400">Sinh viên / Giải tích 1</text>
+<text x="20" y="150" font-size="24" fill="#17243B" font-weight="700">Làm đề kiểm tra giữa kỳ</text>
+<rect x="20" y="184" width="350" height="372" rx="14" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="40" y="220" font-size="17" fill="#17243B" font-weight="700">Kiểm tra giữa kỳ Giải tích 1 (45 phút)</text>
+<rect x="40" y="242" width="190" height="28" rx="14" fill="#FFF3DC"/>
+<text x="52" y="261" font-size="12" fill="#8A4B0F" font-weight="600">Còn 38:45 · Tự nộp khi hết giờ</text>
+<text x="40" y="288" font-size="14" fill="#5D6B82" font-weight="400">Câu 1 / 4 (Trắc nghiệm · 2,5đ): Tính</text>
+<text x="40" y="313" font-size="14" fill="#5D6B82" font-weight="400">lim(x→0) (1 − cos 2x) / (x·sin x).</text>
+<text x="40" y="343" font-size="14" fill="#5D6B82" font-weight="400">○ A. 1 ● B. 2 ○ C. 1/2 ○ D. 0</text>
+<text x="40" y="373" font-size="14" fill="#5D6B82" font-weight="400">Câu 2 / 4 (Trắc nghiệm · 2,5đ): Hệ số</text>
+<text x="40" y="398" font-size="14" fill="#5D6B82" font-weight="400">góc tiếp tuyến y = x² tại x = 1.</text>
+<rect x="40" y="424" width="310" height="44" rx="8" fill="#4338CA"/>
+<text x="56" y="452" font-size="14" fill="#FFFFFF" font-weight="600">Nộp bài kiểm tra</text>
+<rect x="40" y="482" width="310" height="44" rx="8" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="56" y="510" font-size="14" fill="#17243B" font-weight="600">Lưu tạm đáp án</text>
+<rect x="20" y="580" width="350" height="281" rx="14" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="40" y="616" font-size="17" fill="#17243B" font-weight="700">Quy tắc phòng thi mô phỏng</text>
+<rect x="40" y="638" width="190" height="28" rx="14" fill="#EEEDFD"/>
+<text x="52" y="657" font-size="12" fill="#4338CA" font-weight="600">Đang làm bài</text>
+<text x="40" y="684" font-size="14" fill="#5D6B82" font-weight="400">Đồng hồ lưu theo mốc thời gian</text>
+<text x="40" y="709" font-size="14" fill="#5D6B82" font-weight="400">(expiresAt), tải lại trang không reset</text>
+<text x="40" y="734" font-size="14" fill="#5D6B82" font-weight="400">giờ.</text>
+<text x="40" y="764" font-size="14" fill="#5D6B82" font-weight="400">Chụp snapshot đề khi bắt đầu để không bị</text>
+<text x="40" y="789" font-size="14" fill="#5D6B82" font-weight="400">ảnh hưởng nếu giảng viên sửa câu hỏi.</text>
+<text x="40" y="819" font-size="14" fill="#5D6B82" font-weight="400">Tối đa 1 lượt làm · Chống nộp trùng.</text>
+</g>
+</svg>

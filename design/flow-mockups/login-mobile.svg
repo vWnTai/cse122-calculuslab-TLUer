@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="1040" viewBox="0 0 390 1040" role="img" aria-labelledby="title">
+<title id="title">Khách — Chào mừng trở lại — Mobile</title>
+<g font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="390" height="1040" rx="0" fill="#F5F7FB"/>
+<rect x="0" y="0" width="390" height="80" rx="0" fill="#FFFFFF"/>
+<rect x="20" y="20" width="36" height="36" rx="10" fill="#4338CA"/>
+<text x="29" y="46" font-size="27" fill="#FFFFFF" font-weight="600">∫</text>
+<text x="68" y="44" font-size="21" fill="#17243B" font-weight="700">CalculusLab</text>
+<text x="327" y="48" font-size="13" fill="#4338CA" font-weight="600">Menu</text>
+<text x="20" y="112" font-size="12" fill="#5D6B82" font-weight="400">Tài khoản / CalculusLab</text>
+<text x="20" y="150" font-size="24" fill="#17243B" font-weight="700">Chào mừng trở lại</text>
+<rect x="20" y="184" width="350" height="427" rx="14" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="40" y="220" font-size="17" fill="#17243B" font-weight="700">Đăng nhập CalculusLab</text>
+<text x="40" y="252" font-size="14" fill="#5D6B82" font-weight="400">Học hiểu từng bước, nhìn rõ từng khái</text>
+<text x="40" y="277" font-size="14" fill="#5D6B82" font-weight="400">niệm.</text>
+<text x="40" y="307" font-size="12" fill="#5D6B82" font-weight="600">Email *</text>
+<rect x="40" y="319" width="310" height="44" rx="8" fill="white" stroke="#DFE5EF"/>
+<text x="52" y="347" font-size="12" fill="#17243B" font-weight="400">sv.demo@example.com</text>
+<text x="40" y="395" font-size="12" fill="#5D6B82" font-weight="600">Mật khẩu *</text>
+<rect x="40" y="407" width="310" height="44" rx="8" fill="white" stroke="#DFE5EF"/>
+<text x="52" y="435" font-size="12" fill="#17243B" font-weight="400">••••••••</text>
+<rect x="40" y="479" width="310" height="44" rx="8" fill="#4338CA"/>
+<text x="56" y="507" font-size="14" fill="#FFFFFF" font-weight="600">Đăng nhập</text>
+<rect x="40" y="537" width="310" height="44" rx="8" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="56" y="565" font-size="14" fill="#17243B" font-weight="600">Chưa có tài khoản? Đăng ký</text>
+<rect x="20" y="635" width="350" height="223" rx="14" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="40" y="671" font-size="17" fill="#17243B" font-weight="700">Bạn chưa được duyệt?</text>
+<text x="40" y="703" font-size="14" fill="#5D6B82" font-weight="400">Tài khoản chờ duyệt chưa thể đăng nhập.</text>
+<text x="40" y="733" font-size="14" fill="#5D6B82" font-weight="400">Khi bị từ chối, xem lý do và liên hệ</text>
+<text x="40" y="758" font-size="14" fill="#5D6B82" font-weight="400">giảng viên.</text>
+<rect x="40" y="784" width="310" height="44" rx="8" fill="#4338CA"/>
+<text x="56" y="812" font-size="14" fill="#FFFFFF" font-weight="600">Xem trạng thái chờ duyệt</text>
+</g>
+</svg>

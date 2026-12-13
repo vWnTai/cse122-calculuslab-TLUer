@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1103" viewBox="0 0 1440 1103" role="img" aria-labelledby="title">
+<title id="title">Khách — Danh sách &amp; Đề cương khóa học — Desktop</title>
+<g font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="1440" height="1103" rx="0" fill="#F5F7FB"/>
+<rect x="48" y="36" width="36" height="36" rx="10" fill="#4338CA"/>
+<text x="57" y="62" font-size="27" fill="#FFFFFF" font-weight="600">∫</text>
+<text x="96" y="60" font-size="21" fill="#17243B" font-weight="700">CalculusLab</text>
+<rect x="0" y="104" width="416" height="936" rx="0" fill="#EEEDFD"/>
+<text x="48" y="210" font-size="30" fill="#4338CA" font-weight="700">Toán học trở nên</text>
+<text x="48" y="254" font-size="30" fill="#4338CA" font-weight="700">dễ hình dung hơn.</text>
+<text x="48" y="310" font-size="17" fill="#5D6B82" font-weight="400">Đồ thị tương tác.</text>
+<text x="48" y="348" font-size="17" fill="#5D6B82" font-weight="400">Lời giải từng bước.</text>
+<text x="48" y="386" font-size="17" fill="#5D6B82" font-weight="400">Theo dõi tiến bộ của bạn.</text>
+<text x="464" y="146" font-size="28" fill="#17243B" font-weight="700">Danh sách &amp; Đề cương khóa học</text>
+<rect x="464" y="184" width="704" height="256" rx="14" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="484" y="220" font-size="20" fill="#17243B" font-weight="700">Tìm kiếm &amp; lọc khóa học</text>
+<text x="484" y="252" font-size="13" fill="#5D6B82" font-weight="600">Tìm theo tên / mã khóa</text>
+<rect x="484" y="264" width="664" height="44" rx="8" fill="white" stroke="#DFE5EF"/>
+<text x="496" y="292" font-size="14" fill="#17243B" font-weight="400">Giải tích</text>
+<text x="484" y="340" font-size="13" fill="#5D6B82" font-weight="600">Học kỳ</text>
+<rect x="484" y="352" width="664" height="44" rx="8" fill="white" stroke="#DFE5EF"/>
+<text x="496" y="380" font-size="14" fill="#17243B" font-weight="400">Tất cả học kỳ</text>
+<rect x="464" y="464" width="704" height="292" rx="14" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="484" y="500" font-size="20" fill="#17243B" font-weight="700">MATH101 · Giải tích 1 — Hàm một biến số</text>
+<rect x="484" y="522" width="190" height="28" rx="14" fill="#E8F5EE"/>
+<text x="496" y="541" font-size="12" fill="#146C52" font-weight="600">Hoạt động</text>
+<text x="484" y="568" font-size="14" fill="#5D6B82" font-weight="400">HK1 2026-2027 · 4 chương · 7 bài giảng xuất bản.</text>
+<text x="484" y="598" font-size="14" fill="#5D6B82" font-weight="400">Giới hạn, VCB, đạo hàm &amp; tiếp tuyến, tổng Riemann, chuỗi Taylor–Maclaurin.</text>
+<rect x="484" y="624" width="664" height="44" rx="8" fill="#4338CA"/>
+<text x="500" y="652" font-size="14" fill="#FFFFFF" font-weight="600">Xem chương trình &amp; Đăng ký học</text>
+<rect x="484" y="682" width="664" height="44" rx="8" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="500" y="710" font-size="14" fill="#17243B" font-weight="600">Quay lại trang chủ</text>
+<rect x="464" y="780" width="704" height="259" rx="14" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="484" y="816" font-size="20" fill="#17243B" font-weight="700">MATH102 · Giải tích 2 — Hàm nhiều biến</text>
+<rect x="484" y="838" width="190" height="28" rx="14" fill="#E8F5EE"/>
+<text x="496" y="857" font-size="12" fill="#146C52" font-weight="600">Hoạt động</text>
+<text x="484" y="884" font-size="14" fill="#5D6B82" font-weight="400">HK2 2026-2027 · 4 chương · 4 bài giảng tổng hợp.</text>
+<text x="484" y="914" font-size="14" fill="#5D6B82" font-weight="400">6 mặt bậc hai, đạo hàm riêng, Gradient, cực trị Hessian, tích phân bội hai,</text>
+<text x="484" y="939" font-size="14" fill="#5D6B82" font-weight="400">Định lý Green.</text>
+<rect x="484" y="965" width="664" height="44" rx="8" fill="#4338CA"/>
+<text x="500" y="993" font-size="14" fill="#FFFFFF" font-weight="600">Xem phòng đồ thị GT2</text>
+</g>
+</svg>

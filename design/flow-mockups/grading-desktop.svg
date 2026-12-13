@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1112" viewBox="0 0 1440 1112" role="img" aria-labelledby="title">
+<title id="title">Giảng viên — Chấm bài và phản hồi — Desktop</title>
+<g font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="1440" height="1112" rx="0" fill="#F5F7FB"/>
+<rect x="0" y="0" width="1440" height="144" rx="0" fill="#FFFFFF"/>
+<rect x="36" y="20" width="36" height="36" rx="10" fill="#4338CA"/>
+<text x="45" y="46" font-size="27" fill="#FFFFFF" font-weight="600">∫</text>
+<text x="84" y="44" font-size="21" fill="#17243B" font-weight="700">CalculusLab</text>
+<rect x="260" y="24" width="160" height="28" rx="14" fill="#F5F7FB"/>
+<text x="272" y="43" font-size="12" fill="#5D6B82" font-weight="600">Giảng viên</text>
+<rect x="872" y="24" width="180" height="28" rx="14" fill="#F5F7FB"/>
+<text x="884" y="43" font-size="12" fill="#5D6B82" font-weight="600">HK I · 2026–2027</text>
+<text x="1080" y="47" font-size="13" fill="#5D6B82" font-weight="400">Trợ giúp</text>
+<text x="1190" y="47" font-size="13" fill="#5D6B82" font-weight="400">Đăng xuất</text>
+<circle cx="1370" cy="40" r="20" fill="#4338CA"/>
+<text x="1359" y="46" font-size="12" fill="#FFFFFF" font-weight="700">GV</text>
+<line x1="36" y1="72" x2="1404" y2="72" stroke="#DFE5EF" stroke-width="1"/>
+<text x="52" y="112" font-size="14" fill="#5D6B82" font-weight="400">Bài giảng</text>
+<text x="172" y="112" font-size="14" fill="#5D6B82" font-weight="400">Bài tập &amp; đề</text>
+<text x="308" y="112" font-size="14" fill="#5D6B82" font-weight="400">Ngân hàng câu hỏi</text>
+<rect x="468" y="84" width="112" height="44" rx="8" fill="#EEEDFD"/>
+<text x="484" y="112" font-size="14" fill="#4338CA" font-weight="600">Chấm bài</text>
+<text x="604" y="112" font-size="14" fill="#5D6B82" font-weight="400">Thống kê lớp</text>
+<line x1="0" y1="144" x2="1440" y2="144" stroke="#DFE5EF" stroke-width="1"/>
+<text x="36" y="198" font-size="28" fill="#17243B" font-weight="700">Chấm bài và phản hồi</text>
+<text x="36" y="227" font-size="14" fill="#5D6B82" font-weight="400">CalculusLab  /  grading.html</text>
+<rect x="36.0" y="256" width="850.7703180212013" height="236" rx="14" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="60.169611307420496" y="292" font-size="20" fill="#17243B" font-weight="700">Bài nộp SUB-DEMO-01</text>
+<rect x="60.169611307420496" y="314" width="229.61130742049468" height="28" rx="14" fill="#FFF3DC"/>
+<text x="74.67137809187278" y="333" font-size="12" fill="#8A4B0F" font-weight="600">Chờ chấm</text>
+<text x="60.169611307420496" y="360" font-size="14" fill="#5D6B82" font-weight="400">Sinh viên mẫu · SV-DEMO-01</text>
+<text x="60.169611307420496" y="390" font-size="14" fill="#5D6B82" font-weight="400">Trắc nghiệm: 4 / 4 · Chờ chấm tự luận.</text>
+<text x="60.169611307420496" y="420" font-size="14" fill="#5D6B82" font-weight="400">Bài làm: f′(x) = 2x;</text>
+<text x="60.169611307420496" y="450" font-size="14" fill="#5D6B82" font-weight="400">y = 2(x − 1) + 1 = 2x − 1.</text>
+<rect x="36.0" y="516" width="850.7703180212013" height="372" rx="14" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="60.169611307420496" y="552" font-size="20" fill="#17243B" font-weight="700">Đánh giá phần tự luận</text>
+<text x="60.169611307420496" y="584" font-size="13" fill="#5D6B82" font-weight="600">Điểm tự luận * · Từ 0 đến 6</text>
+<rect x="60.169611307420496" y="596" width="802.4310954063603" height="44" rx="8" fill="white" stroke="#DFE5EF"/>
+<text x="74.67137809187278" y="624" font-size="14" fill="#17243B" font-weight="400">4,5</text>
+<text x="60.169611307420496" y="672" font-size="13" fill="#5D6B82" font-weight="600">Nhận xét *</text>
+<rect x="60.169611307420496" y="684" width="802.4310954063603" height="44" rx="8" fill="white" stroke="#DFE5EF"/>
+<text x="74.67137809187278" y="712" font-size="14" fill="#17243B" font-weight="400">Đúng phương pháp. Cần nêu rõ f(1) = 1.</text>
+<rect x="60.169611307420496" y="756" width="802.4310954063603" height="44" rx="8" fill="#4338CA"/>
+<text x="79.50530035335689" y="784" font-size="14" fill="#FFFFFF" font-weight="600">Lưu điểm và gửi phản hồi</text>
+<rect x="60.169611307420496" y="814" width="802.4310954063603" height="44" rx="8" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="79.50530035335689" y="842" font-size="14" fill="#17243B" font-weight="600">Quay lại danh sách</text>
+<rect x="915.773851590106" y="256" width="488.22614840989394" height="200" rx="14" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="939.9434628975265" y="292" font-size="17" fill="#17243B" font-weight="700">Rubric chấm điểm</text>
+<text x="939.9434628975265" y="324" font-size="14" fill="#5D6B82" font-weight="400">Tính f′(x) đúng: 2 điểm.</text>
+<text x="939.9434628975265" y="354" font-size="14" fill="#5D6B82" font-weight="400">Xác định điểm và hệ số góc: 2 điểm.</text>
+<text x="939.9434628975265" y="384" font-size="14" fill="#5D6B82" font-weight="400">Lập phương trình đúng: 2 điểm.</text>
+<text x="939.9434628975265" y="414" font-size="14" fill="#5D6B82" font-weight="400">Tổng dự kiến: 4 + 4,5 = 8,5 / 10.</text>
+</g>
+</svg>

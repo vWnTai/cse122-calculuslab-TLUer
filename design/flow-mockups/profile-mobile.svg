@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="1137" viewBox="0 0 390 1137" role="img" aria-labelledby="title">
+<title id="title">Sinh viên — Hồ sơ &amp; Cài đặt cá nhân — Mobile</title>
+<g font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="390" height="1137" rx="0" fill="#F5F7FB"/>
+<rect x="0" y="0" width="390" height="80" rx="0" fill="#FFFFFF"/>
+<rect x="20" y="20" width="36" height="36" rx="10" fill="#4338CA"/>
+<text x="29" y="46" font-size="27" fill="#FFFFFF" font-weight="600">∫</text>
+<text x="68" y="44" font-size="21" fill="#17243B" font-weight="700">CalculusLab</text>
+<text x="327" y="48" font-size="13" fill="#4338CA" font-weight="600">Menu</text>
+<text x="20" y="112" font-size="12" fill="#5D6B82" font-weight="400">Sinh viên / Giải tích 1</text>
+<text x="20" y="150" font-size="24" fill="#17243B" font-weight="700">Hồ sơ &amp; Cài đặt cá nhân</text>
+<rect x="20" y="184" width="350" height="493" rx="14" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="40" y="220" font-size="17" fill="#17243B" font-weight="700">Thông tin cá nhân</text>
+<rect x="40" y="242" width="190" height="28" rx="14" fill="#E8F5EE"/>
+<text x="52" y="261" font-size="12" fill="#146C52" font-weight="600">Sinh viên · Hoạt động</text>
+<text x="40" y="288" font-size="14" fill="#5D6B82" font-weight="400">Trần Văn An · Mã SV: 2451060101 · Lớp</text>
+<text x="40" y="313" font-size="14" fill="#5D6B82" font-weight="400">66CNTT1 · Hoạt động.</text>
+<text x="40" y="343" font-size="12" fill="#5D6B82" font-weight="600">Họ và tên *</text>
+<rect x="40" y="355" width="310" height="44" rx="8" fill="white" stroke="#DFE5EF"/>
+<text x="52" y="383" font-size="12" fill="#17243B" font-weight="400">Trần Văn An</text>
+<text x="40" y="431" font-size="12" fill="#5D6B82" font-weight="600">Email *</text>
+<rect x="40" y="443" width="310" height="44" rx="8" fill="white" stroke="#DFE5EF"/>
+<text x="52" y="471" font-size="12" fill="#17243B" font-weight="400">sv.an@e.tlu.edu.vn</text>
+<text x="40" y="519" font-size="12" fill="#5D6B82" font-weight="600">Đơn vị / lớp</text>
+<rect x="40" y="531" width="310" height="44" rx="8" fill="white" stroke="#DFE5EF"/>
+<text x="52" y="559" font-size="12" fill="#17243B" font-weight="400">Khoa CNTT — Lớp 66CNTT1</text>
+<rect x="40" y="603" width="310" height="44" rx="8" fill="#4338CA"/>
+<text x="56" y="631" font-size="14" fill="#FFFFFF" font-weight="600">Lưu hồ sơ</text>
+<rect x="20" y="701" width="350" height="372" rx="14" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="40" y="737" font-size="17" fill="#17243B" font-weight="700">Tùy chỉnh giao diện &amp; Dữ liệu demo (tích hợp)</text>
+<text x="40" y="769" font-size="12" fill="#5D6B82" font-weight="600">Giao diện</text>
+<rect x="40" y="781" width="310" height="44" rx="8" fill="white" stroke="#DFE5EF"/>
+<text x="52" y="809" font-size="12" fill="#17243B" font-weight="400">Sáng / Tối (Dark mode)</text>
+<text x="40" y="857" font-size="12" fill="#5D6B82" font-weight="600">Cỡ chữ</text>
+<rect x="40" y="869" width="310" height="44" rx="8" fill="white" stroke="#DFE5EF"/>
+<text x="52" y="897" font-size="12" fill="#17243B" font-weight="400">Mặc định (16px) / Lớn (18px)</text>
+<rect x="40" y="941" width="310" height="44" rx="8" fill="#4338CA"/>
+<text x="56" y="969" font-size="14" fill="#FFFFFF" font-weight="600">Lưu tùy chọn</text>
+<rect x="40" y="999" width="310" height="44" rx="8" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="56" y="1027" font-size="14" fill="#17243B" font-weight="600">Xem thông báo</text>
+</g>
+</svg>
