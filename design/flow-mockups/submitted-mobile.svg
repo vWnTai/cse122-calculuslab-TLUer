@@ -1,24 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="390" height="1040" viewBox="0 0 390 1040" role="img" aria-labelledby="title">
-<title id="title">Sinh viên — Đã nộp bài thành công — Mobile</title>
-<g font-family="Segoe UI, Arial, sans-serif">
-<rect x="0" y="0" width="390" height="1040" rx="0" fill="#F5F7FB"/>
-<rect x="0" y="0" width="390" height="80" rx="0" fill="#FFFFFF"/>
-<rect x="20" y="20" width="36" height="36" rx="10" fill="#4338CA"/>
-<text x="29" y="46" font-size="27" fill="#FFFFFF" font-weight="600">∫</text>
-<text x="68" y="44" font-size="21" fill="#17243B" font-weight="700">CalculusLab</text>
-<text x="327" y="48" font-size="13" fill="#4338CA" font-weight="600">Menu</text>
-<text x="20" y="112" font-size="12" fill="#5D6B82" font-weight="400">Sinh viên / Giải tích 1</text>
-<text x="20" y="150" font-size="24" fill="#17243B" font-weight="700">Đã nộp bài thành công</text>
-<rect x="20" y="184" width="350" height="322" rx="14" fill="#FFFFFF" stroke="#DFE5EF"/>
-<text x="40" y="220" font-size="17" fill="#17243B" font-weight="700">Bài nộp SUB-DEMO-01</text>
-<rect x="40" y="242" width="190" height="28" rx="14" fill="#FFF3DC"/>
-<text x="52" y="261" font-size="12" fill="#8A4B0F" font-weight="600">Chờ chấm</text>
-<text x="40" y="288" font-size="14" fill="#5D6B82" font-weight="400">Trắc nghiệm: 1 / 1 câu đúng.</text>
-<text x="40" y="318" font-size="14" fill="#5D6B82" font-weight="400">Điểm trắc nghiệm tạm thời: 4 / 4.</text>
-<text x="40" y="348" font-size="14" fill="#5D6B82" font-weight="400">Tự luận: chờ chấm, chưa có điểm tổng.</text>
-<rect x="40" y="374" width="310" height="44" rx="8" fill="#4338CA"/>
-<text x="56" y="402" font-size="14" fill="#FFFFFF" font-weight="600">Xem lời giải từng bước</text>
-<rect x="40" y="432" width="310" height="44" rx="8" fill="#FFFFFF" stroke="#DFE5EF"/>
-<text x="56" y="460" font-size="14" fill="#17243B" font-weight="600">Xem tiến độ hiện tại</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="786" viewBox="0 0 390 786" role="img" aria-labelledby="title">
+<title id="title">Sinh viên — Bài đã nộp — Mobile</title>
+<g font-family="Segoe UI, system-ui, Arial, sans-serif">
+<rect x="0" y="0" width="390" height="786" fill="#F5F7FB"/>
+<rect x="0" y="0" width="390" height="58" fill="#FFFFFF"/>
+<line x1="0" y1="58" x2="390" y2="58" stroke="#DFE5EF"/>
+<rect x="16" y="14" width="30" height="30" rx="8" fill="#4338CA"/>
+<text x="31" y="35" text-anchor="middle" font-size="18" fill="#FFFFFF" font-weight="700">∫</text>
+<text x="54" y="35" font-size="16" fill="#17243B" font-weight="800">CalculusLab</text>
+<rect x="194" y="13" width="46" height="32" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="217.0" y="34.0" text-anchor="middle" font-size="11" fill="#17243B" font-weight="600">TB 2</text>
+<rect x="246" y="13" width="56" height="32" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="274.0" y="34.0" text-anchor="middle" font-size="11" fill="#17243B" font-weight="600">Hồ sơ</text>
+<rect x="308" y="13" width="66" height="32" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="341.0" y="34.0" text-anchor="middle" font-size="11" fill="#17243B" font-weight="600">Menu</text>
+<text x="16" y="92" font-size="22" fill="#17243B" font-weight="800">Luyện tập</text>
+<rect x="16" y="108" width="358" height="316" rx="14" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="30" y="136" font-size="17" fill="#17243B" font-weight="700">Bài đã nộp</text>
+<rect x="272" y="118" width="66" height="22" rx="11" fill="#FFF3DC"/><text x="281" y="132" font-size="10.5" fill="#8A4B0F" font-weight="700">Chờ chấm</text>
+<rect x="30" y="152" width="160" height="72" rx="10" fill="#F5F7FB" stroke="#DFE5EF"/>
+<text x="42" y="174" font-size="11" fill="#5D6B82">Điểm tổng</text>
+<text x="42" y="206" font-size="18" fill="#17243B" font-weight="800">Chờ chấm</text>
+<rect x="200" y="152" width="160" height="72" rx="10" fill="#F5F7FB" stroke="#DFE5EF"/>
+<text x="212" y="174" font-size="11" fill="#5D6B82">Điểm trắc nghiệm</text>
+<text x="212" y="206" font-size="18" fill="#17243B" font-weight="800">4,00</text>
+<text x="30" y="252" font-size="12.5" fill="#17243B" font-weight="700">Câu 3 (Tự luận): I = ∫[0..1] x·eˣ dx</text>
+<text x="30" y="274" font-size="12" fill="#5D6B82">Đặt u = x, dv = eˣ dx ⇒ I = 1.</text>
+<rect x="30" y="294" width="330" height="36" rx="9" fill="#4338CA" stroke="#4338CA"/><text x="195.0" y="317.0" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="600">Mở lời giải toàn màn hình</text>
+<rect x="30" y="340" width="160" height="34" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="110.0" y="362.0" text-anchor="middle" font-size="12" fill="#17243B" font-weight="600">Xem tiến độ</text>
+<rect x="200" y="340" width="160" height="34" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="280.0" y="362.0" text-anchor="middle" font-size="12" fill="#17243B" font-weight="600">Làm lượt mới</text>
+<rect x="16" y="440" width="358" height="260" rx="14" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="30" y="468" font-size="15" fill="#17243B" font-weight="700">Lời giải từng bước (Tiến / Lùi)</text>
+<rect x="30" y="482" width="330" height="32" rx="8" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="42" y="502" font-size="12" fill="#17243B">Câu 3 (Tự luận) ▾</text>
+<rect x="30" y="524" width="330" height="92" rx="9" fill="#EEEDFD" stroke="#4338CA"/>
+<text x="42" y="546" font-size="12" fill="#4338CA" font-weight="700">Bước 1 / 4 · Đang xem</text>
+<text x="42" y="568" font-size="12" fill="#17243B">Đặt u = x và dv = eˣ dx</text>
+<text x="42" y="590" font-size="11.5" fill="#5D6B82">Ưu tiên Loga – Đa thức – Lượng giác – Mũ.</text>
+<rect x="30" y="632" width="156" height="36" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="108.0" y="655.0" text-anchor="middle" font-size="12" fill="#17243B" font-weight="600">← Bước trước</text>
+<rect x="196" y="632" width="164" height="36" rx="9" fill="#4338CA" stroke="#4338CA"/><text x="278.0" y="655.0" text-anchor="middle" font-size="12" fill="#FFFFFF" font-weight="600">Bước tiếp theo →</text>
+<line x1="16" y1="722" x2="374" y2="722" stroke="#DFE5EF"/><text x="16" y="746" font-size="12" fill="#17243B" font-weight="700">∫ CalculusLab · Học hiểu, làm được.</text><text x="16" y="764" font-size="10.5" fill="#5D6B82">© Học liệu số Bộ môn Toán — Trường Đại học Thủy Lợi.</text>
 </g>
 </svg>

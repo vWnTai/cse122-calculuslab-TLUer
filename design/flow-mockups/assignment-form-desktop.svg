@@ -1,53 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1112" viewBox="0 0 1440 1112" role="img" aria-labelledby="title">
-<title id="title">Giảng viên — Tạo và giao bài tập — Desktop</title>
-<g font-family="Segoe UI, Arial, sans-serif">
-<rect x="0" y="0" width="1440" height="1112" rx="0" fill="#F5F7FB"/>
-<rect x="0" y="0" width="1440" height="144" rx="0" fill="#FFFFFF"/>
-<rect x="36" y="20" width="36" height="36" rx="10" fill="#4338CA"/>
-<text x="45" y="46" font-size="27" fill="#FFFFFF" font-weight="600">∫</text>
-<text x="84" y="44" font-size="21" fill="#17243B" font-weight="700">CalculusLab</text>
-<rect x="260" y="24" width="160" height="28" rx="14" fill="#F5F7FB"/>
-<text x="272" y="43" font-size="12" fill="#5D6B82" font-weight="600">Giảng viên</text>
-<rect x="872" y="24" width="180" height="28" rx="14" fill="#F5F7FB"/>
-<text x="884" y="43" font-size="12" fill="#5D6B82" font-weight="600">HK I · 2026–2027</text>
-<text x="1080" y="47" font-size="13" fill="#5D6B82" font-weight="400">Trợ giúp</text>
-<text x="1190" y="47" font-size="13" fill="#5D6B82" font-weight="400">Đăng xuất</text>
-<circle cx="1370" cy="40" r="20" fill="#4338CA"/>
-<text x="1359" y="46" font-size="12" fill="#FFFFFF" font-weight="700">GV</text>
-<line x1="36" y1="72" x2="1404" y2="72" stroke="#DFE5EF" stroke-width="1"/>
-<text x="52" y="112" font-size="14" fill="#5D6B82" font-weight="400">Bài giảng</text>
-<rect x="156" y="84" width="128" height="44" rx="8" fill="#EEEDFD"/>
-<text x="172" y="112" font-size="14" fill="#4338CA" font-weight="600">Bài tập &amp; đề</text>
-<text x="308" y="112" font-size="14" fill="#5D6B82" font-weight="400">Ngân hàng câu hỏi</text>
-<text x="484" y="112" font-size="14" fill="#5D6B82" font-weight="400">Chấm bài</text>
-<text x="604" y="112" font-size="14" fill="#5D6B82" font-weight="400">Thống kê lớp</text>
-<line x1="0" y1="144" x2="1440" y2="144" stroke="#DFE5EF" stroke-width="1"/>
-<text x="36" y="198" font-size="28" fill="#17243B" font-weight="700">Tạo và giao bài tập</text>
-<text x="36" y="227" font-size="14" fill="#5D6B82" font-weight="400">CalculusLab  /  assignment-manager.html</text>
-<rect x="36.0" y="256" width="850.7703180212013" height="548" rx="14" fill="#FFFFFF" stroke="#DFE5EF"/>
-<text x="60.169611307420496" y="292" font-size="20" fill="#17243B" font-weight="700">Thông tin bài tập</text>
-<text x="60.169611307420496" y="324" font-size="13" fill="#5D6B82" font-weight="600">Tên bài tập *</text>
-<rect x="60.169611307420496" y="336" width="802.4310954063603" height="44" rx="8" fill="white" stroke="#DFE5EF"/>
-<text x="74.67137809187278" y="364" font-size="14" fill="#17243B" font-weight="400">Bài tập đạo hàm</text>
-<text x="60.169611307420496" y="412" font-size="13" fill="#5D6B82" font-weight="600">Bài giảng *</text>
-<rect x="60.169611307420496" y="424" width="802.4310954063603" height="44" rx="8" fill="white" stroke="#DFE5EF"/>
-<text x="74.67137809187278" y="452" font-size="14" fill="#17243B" font-weight="400">Đạo hàm và tiếp tuyến</text>
-<text x="60.169611307420496" y="500" font-size="13" fill="#5D6B82" font-weight="600">Hạn nộp *</text>
-<rect x="60.169611307420496" y="512" width="802.4310954063603" height="44" rx="8" fill="white" stroke="#DFE5EF"/>
-<text x="74.67137809187278" y="540" font-size="14" fill="#17243B" font-weight="400">Theo lịch học đã chốt · Giờ Việt Nam</text>
-<text x="60.169611307420496" y="588" font-size="13" fill="#5D6B82" font-weight="600">Số lượt làm *</text>
-<rect x="60.169611307420496" y="600" width="802.4310954063603" height="44" rx="8" fill="white" stroke="#DFE5EF"/>
-<text x="74.67137809187278" y="628" font-size="14" fill="#17243B" font-weight="400">1</text>
-<rect x="60.169611307420496" y="672" width="802.4310954063603" height="44" rx="8" fill="#4338CA"/>
-<text x="79.50530035335689" y="700" font-size="14" fill="#FFFFFF" font-weight="600">Lưu và giao bài</text>
-<rect x="60.169611307420496" y="730" width="802.4310954063603" height="44" rx="8" fill="#FFFFFF" stroke="#DFE5EF"/>
-<text x="79.50530035335689" y="758" font-size="14" fill="#17243B" font-weight="600">Hủy thay đổi</text>
-<rect x="36.0" y="828" width="850.7703180212013" height="206" rx="14" fill="#FFFFFF" stroke="#DFE5EF"/>
-<text x="60.169611307420496" y="864" font-size="20" fill="#17243B" font-weight="700">Câu hỏi và trọng số</text>
-<rect x="60.169611307420496" y="886" width="229.61130742049468" height="28" rx="14" fill="#EEEDFD"/>
-<text x="74.67137809187278" y="905" font-size="12" fill="#4338CA" font-weight="600">Đã chọn 2 câu</text>
-<text x="60.169611307420496" y="932" font-size="14" fill="#5D6B82" font-weight="400">Câu 1: Tính f′(1) của f(x) = x² · 4 điểm.</text>
-<text x="60.169611307420496" y="962" font-size="14" fill="#5D6B82" font-weight="400">Câu 2: Viết tiếp tuyến tại a = 1 · 6 điểm.</text>
-<text x="60.169611307420496" y="992" font-size="14" fill="#5D6B82" font-weight="400">Tổng trọng số: 10 điểm.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="702" viewBox="0 0 1440 702" role="img" aria-labelledby="title">
+<title id="title">Giảng viên — Tạo bài tập mới — Desktop</title>
+<g font-family="Segoe UI, system-ui, Arial, sans-serif">
+<rect x="0" y="0" width="1440" height="702" fill="#F5F7FB"/>
+<rect x="0" y="0" width="1440" height="64" fill="#FFFFFF"/>
+<line x1="0" y1="64" x2="1440" y2="64" stroke="#DFE5EF"/>
+<rect x="40" y="16" width="32" height="32" rx="9" fill="#4338CA"/>
+<text x="56" y="39" text-anchor="middle" font-size="20" fill="#FFFFFF" font-weight="700">∫</text>
+<text x="82" y="38" font-size="18" fill="#17243B" font-weight="800">CalculusLab</text>
+<rect x="204" y="20" width="83" height="24" rx="12" fill="#F5F7FB"/><text x="214" y="36" font-size="11" fill="#5D6B82" font-weight="700">Giảng viên</text>
+<text x="325" y="37" font-size="13" fill="#5D6B82" font-weight="600">Bài giảng</text>
+<rect x="409" y="15" width="115" height="34" rx="8" fill="#EEEDFD"/>
+<text x="421" y="37" font-size="13" fill="#4338CA" font-weight="700">Bài tập &amp; đề</text>
+<text x="540" y="37" font-size="13" fill="#5D6B82" font-weight="600">Ngân hàng câu hỏi</text>
+<text x="697" y="37" font-size="13" fill="#5D6B82" font-weight="600">Chấm bài</text>
+<text x="785" y="37" font-size="13" fill="#5D6B82" font-weight="600">Thống kê lớp</text>
+<text x="1084" y="37" text-anchor="end" font-size="12" fill="#5D6B82" font-weight="600">TS. Nguyễn Đức Hậu</text>
+<rect x="1096" y="15" width="114" height="34" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="1153.0" y="37.0" text-anchor="middle" font-size="12" fill="#17243B" font-weight="600">Thông báo 2</text>
+<rect x="1218" y="15" width="76" height="34" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="1256.0" y="37.0" text-anchor="middle" font-size="12" fill="#17243B" font-weight="600">Hồ sơ</text>
+<rect x="1302" y="15" width="98" height="34" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="1351.0" y="37.0" text-anchor="middle" font-size="12" fill="#17243B" font-weight="600">Đăng xuất</text>
+<text x="40" y="120" font-size="28" fill="#17243B" font-weight="800">Tạo bài tập mới</text>
+<text x="40" y="146" font-size="14" fill="#5D6B82">Chọn khóa học, bài giảng, hạn nộp giờ Việt Nam và bộ câu hỏi.</text>
+<rect x="40" y="172" width="1360" height="422" rx="16" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="64" y="208" font-size="19" fill="#17243B" font-weight="700">Thông tin bài tập</text>
+<text x="64" y="240" font-size="13.5" fill="#5D6B82">☑ Câu 1: Tính ∫[0..1] x² dx (Trắc nghiệm · 2đ)</text>
+<text x="64" y="268" font-size="13.5" fill="#5D6B82">☑ Câu 2: Tính ∫[0..1] x·eˣ dx (Tự luận · 4đ)</text>
+<text x="64" y="295" font-size="13" fill="#17243B" font-weight="600">Tiêu đề *</text>
+<rect x="64" y="304" width="1312" height="40" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="76" y="328" font-size="13" fill="#17243B">Bài tập Tích phân từng phần &amp; Đổi biến</text>
+<text x="64" y="369" font-size="13" fill="#17243B" font-weight="600">Khóa học *</text>
+<rect x="64" y="378" width="1312" height="40" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="76" y="402" font-size="13" fill="#17243B">Giải tích 1 — Hàm một biến số ▾</text>
+<text x="64" y="443" font-size="13" fill="#17243B" font-weight="600">Hạn nộp · giờ Việt Nam *</text>
+<rect x="64" y="452" width="1312" height="40" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="76" y="476" font-size="13" fill="#17243B">2026-12-30T23:59</text>
+<rect x="64" y="510" width="159.5" height="38" rx="9" fill="#4338CA" stroke="#4338CA"/><text x="143.8" y="534.0" text-anchor="middle" font-size="13" fill="#FFFFFF" font-weight="600">Lưu và giao bài</text>
+<line x1="40" y1="630" x2="1400" y2="630" stroke="#DFE5EF"/><text x="40" y="658" font-size="13" fill="#17243B" font-weight="700">∫ CalculusLab · Học hiểu, làm được.</text><text x="40" y="678" font-size="11.5" fill="#5D6B82">© Bản quyền nội dung học liệu số thuộc về TS. Nguyễn Đức Hậu (Giải tích 1) &amp; TS. Nguyễn Hữu Thọ (Giải tích 2) — Bộ môn Toán, Trường Đại học Thủy Lợi.</text><text x="1400" y="664" text-anchor="end" font-size="13" fill="#4338CA" font-weight="600">Trang chủ</text>
 </g>
 </svg>

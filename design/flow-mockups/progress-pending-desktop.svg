@@ -1,42 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1112" viewBox="0 0 1440 1112" role="img" aria-labelledby="title">
-<title id="title">Sinh viên — Điểm và tiến độ của tôi — Desktop</title>
-<g font-family="Segoe UI, Arial, sans-serif">
-<rect x="0" y="0" width="1440" height="1112" rx="0" fill="#F5F7FB"/>
-<rect x="0" y="0" width="1440" height="144" rx="0" fill="#FFFFFF"/>
-<rect x="36" y="20" width="36" height="36" rx="10" fill="#4338CA"/>
-<text x="45" y="46" font-size="27" fill="#FFFFFF" font-weight="600">∫</text>
-<text x="84" y="44" font-size="21" fill="#17243B" font-weight="700">CalculusLab</text>
-<rect x="260" y="24" width="160" height="28" rx="14" fill="#F5F7FB"/>
-<text x="272" y="43" font-size="12" fill="#5D6B82" font-weight="600">Sinh viên</text>
-<rect x="872" y="24" width="180" height="28" rx="14" fill="#F5F7FB"/>
-<text x="884" y="43" font-size="12" fill="#5D6B82" font-weight="600">HK I · 2026–2027</text>
-<text x="1080" y="47" font-size="13" fill="#5D6B82" font-weight="400">Trợ giúp</text>
-<text x="1190" y="47" font-size="13" fill="#5D6B82" font-weight="400">Đăng xuất</text>
-<circle cx="1370" cy="40" r="20" fill="#4338CA"/>
-<text x="1359" y="46" font-size="12" fill="#FFFFFF" font-weight="700">SV</text>
-<line x1="36" y1="72" x2="1404" y2="72" stroke="#DFE5EF" stroke-width="1"/>
-<text x="52" y="112" font-size="14" fill="#5D6B82" font-weight="400">Khóa học của tôi</text>
-<text x="220" y="112" font-size="14" fill="#5D6B82" font-weight="400">Học bài</text>
-<text x="340" y="112" font-size="14" fill="#5D6B82" font-weight="400">Luyện tập</text>
-<text x="460" y="112" font-size="14" fill="#5D6B82" font-weight="400">Kiểm tra</text>
-<rect x="564" y="84" width="152" height="44" rx="8" fill="#EEEDFD"/>
-<text x="580" y="112" font-size="14" fill="#4338CA" font-weight="600">Tiến độ học tập</text>
-<text x="740" y="112" font-size="14" fill="#5D6B82" font-weight="400">Thẻ công thức</text>
-<line x1="0" y1="144" x2="1440" y2="144" stroke="#DFE5EF" stroke-width="1"/>
-<text x="36" y="198" font-size="28" fill="#17243B" font-weight="700">Điểm và tiến độ của tôi</text>
-<text x="36" y="227" font-size="14" fill="#5D6B82" font-weight="400">CalculusLab  /  my-progress.html</text>
-<rect x="36.0" y="256" width="850.7703180212013" height="140" rx="14" fill="#FFFFFF" stroke="#DFE5EF"/>
-<text x="60.169611307420496" y="292" font-size="20" fill="#17243B" font-weight="700">Tiến độ học Giải tích 1</text>
-<text x="60.169611307420496" y="324" font-size="14" fill="#5D6B82" font-weight="400">2 / 5 bài đã hoàn thành · 40%</text>
-<text x="60.169611307420496" y="354" font-size="14" fill="#5D6B82" font-weight="400">Tiến độ học được tính riêng với điểm bài tập.</text>
-<rect x="36.0" y="420" width="850.7703180212013" height="264" rx="14" fill="#FFFFFF" stroke="#DFE5EF"/>
-<text x="60.169611307420496" y="456" font-size="20" fill="#17243B" font-weight="700">Bài tập đạo hàm</text>
-<rect x="60.169611307420496" y="478" width="229.61130742049468" height="28" rx="14" fill="#FFF3DC"/>
-<text x="74.67137809187278" y="497" font-size="12" fill="#8A4B0F" font-weight="600">Chờ chấm</text>
-<text x="60.169611307420496" y="524" font-size="14" fill="#5D6B82" font-weight="400">Bài nộp: SUB-DEMO-01</text>
-<text x="60.169611307420496" y="554" font-size="14" fill="#5D6B82" font-weight="400">Trắc nghiệm tạm thời: 4 / 4.</text>
-<text x="60.169611307420496" y="584" font-size="14" fill="#5D6B82" font-weight="400">Điểm tổng: — · Đang chờ chấm tự luận.</text>
-<rect x="60.169611307420496" y="610" width="802.4310954063603" height="44" rx="8" fill="#4338CA"/>
-<text x="79.50530035335689" y="638" font-size="14" fill="#FFFFFF" font-weight="600">Xem bài đã nộp</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="582" viewBox="0 0 1440 582" role="img" aria-labelledby="title">
+<title id="title">Sinh viên — Tiến độ của tôi — Desktop</title>
+<g font-family="Segoe UI, system-ui, Arial, sans-serif">
+<rect x="0" y="0" width="1440" height="582" fill="#F5F7FB"/>
+<rect x="0" y="0" width="1440" height="64" fill="#FFFFFF"/>
+<line x1="0" y1="64" x2="1440" y2="64" stroke="#DFE5EF"/>
+<rect x="40" y="16" width="32" height="32" rx="9" fill="#4338CA"/>
+<text x="56" y="39" text-anchor="middle" font-size="20" fill="#FFFFFF" font-weight="700">∫</text>
+<text x="82" y="38" font-size="18" fill="#17243B" font-weight="800">CalculusLab</text>
+<rect x="204" y="20" width="77" height="24" rx="12" fill="#F5F7FB"/><text x="214" y="36" font-size="11" fill="#5D6B82" font-weight="700">Sinh viên</text>
+<text x="319" y="37" font-size="13" fill="#5D6B82" font-weight="600">Khóa học</text>
+<text x="407" y="37" font-size="13" fill="#5D6B82" font-weight="600">Bài giảng</text>
+<text x="503" y="37" font-size="13" fill="#5D6B82" font-weight="600">Luyện tập</text>
+<text x="599" y="37" font-size="13" fill="#5D6B82" font-weight="600">Kiểm tra</text>
+<rect x="675" y="15" width="77" height="34" rx="8" fill="#EEEDFD"/>
+<text x="687" y="37" font-size="13" fill="#4338CA" font-weight="700">Tiến độ</text>
+<text x="768" y="37" font-size="13" fill="#5D6B82" font-weight="600">Thẻ công thức</text>
+<text x="1084" y="37" text-anchor="end" font-size="12" fill="#5D6B82" font-weight="600">Trần Văn An</text>
+<rect x="1096" y="15" width="114" height="34" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="1153.0" y="37.0" text-anchor="middle" font-size="12" fill="#17243B" font-weight="600">Thông báo 2</text>
+<rect x="1218" y="15" width="76" height="34" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="1256.0" y="37.0" text-anchor="middle" font-size="12" fill="#17243B" font-weight="600">Hồ sơ</text>
+<rect x="1302" y="15" width="98" height="34" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="1351.0" y="37.0" text-anchor="middle" font-size="12" fill="#17243B" font-weight="600">Đăng xuất</text>
+<text x="40" y="120" font-size="28" fill="#17243B" font-weight="800">Tiến độ của tôi</text>
+<text x="40" y="146" font-size="14" fill="#5D6B82">Phân biệt rõ bài chờ chấm (chưa có điểm tổng) với bài đã chấm.</text>
+<rect x="40" y="172" width="440" height="104" rx="16" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="62" y="202" font-size="12.5" fill="#5D6B82" font-weight="600">Bài đã học</text>
+<text x="62" y="240" font-size="28" fill="#17243B" font-weight="800">5</text>
+<text x="62" y="262" font-size="11.5" fill="#5D6B82">Giải tích 1 &amp; Giải tích 2</text>
+<rect x="500" y="172" width="440" height="104" rx="16" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="522" y="202" font-size="12.5" fill="#5D6B82" font-weight="600">Bài đã được chấm</text>
+<text x="522" y="240" font-size="28" fill="#17243B" font-weight="800">2</text>
+<text x="522" y="262" font-size="11.5" fill="#5D6B82">1 bài tự luận đang chờ chấm</text>
+<rect x="960" y="172" width="440" height="104" rx="16" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="982" y="202" font-size="12.5" fill="#5D6B82" font-weight="600">Điểm trung bình</text>
+<text x="982" y="240" font-size="28" fill="#17243B" font-weight="800">8,5 / 10</text>
+<text x="982" y="262" font-size="11.5" fill="#5D6B82">Không tính bài chờ chấm là 0</text>
+<rect x="40" y="298" width="1360" height="176" rx="16" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="64" y="334" font-size="19" fill="#17243B" font-weight="700">Lịch sử bài làm</text>
+<rect x="64" y="352" width="126" height="24" rx="12" fill="#FFF3DC"/><text x="74" y="368" font-size="11.5" fill="#8A4B0F" font-weight="700">Chờ chấm tự luận</text>
+<text x="64" y="402" font-size="13.5" fill="#5D6B82">Bài tập Tối ưu doanh thu &amp; Hình học · Bài tập · Chờ chấm · Chưa có điểm tổng · Xem bài</text>
+<text x="64" y="430" font-size="13.5" fill="#5D6B82">Bài tập Đạo hàm và Tiếp tuyến · Bài tập · Đã chấm · 8,5 / 10 · Xem bài</text>
+<line x1="40" y1="510" x2="1400" y2="510" stroke="#DFE5EF"/><text x="40" y="538" font-size="13" fill="#17243B" font-weight="700">∫ CalculusLab · Học hiểu, làm được.</text><text x="40" y="558" font-size="11.5" fill="#5D6B82">© Bản quyền nội dung học liệu số thuộc về TS. Nguyễn Đức Hậu (Giải tích 1) &amp; TS. Nguyễn Hữu Thọ (Giải tích 2) — Bộ môn Toán, Trường Đại học Thủy Lợi.</text><text x="1400" y="544" text-anchor="end" font-size="13" fill="#4338CA" font-weight="600">Trang chủ</text>
 </g>
 </svg>
