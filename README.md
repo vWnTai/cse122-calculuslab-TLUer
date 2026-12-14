@@ -2,7 +2,7 @@
 
 **Hệ thống hỗ trợ giảng dạy và học tập môn Toán cao cấp**
 
-Đồ án học phần **Phát triển ứng dụng Web cơ bản – CSE122**, do nhóm **3 sinh viên** thực hiện (**SV!:** PHAM BA CHUNG · **SV2:** NGUYEN PHUONG CHINH · **SV3:** NGUYEN VAN TAI). Sản phẩm hướng tới nguyên mẫu web frontend nhiều trang, hỗ trợ bốn vai trò và sử dụng dữ liệu qua mock API.
+Đồ án học phần **Phát triển ứng dụng Web cơ bản – CSE122**, do nhóm **3 sinh viên** thực hiện (**SV1:** PHAM BA CHUNG · **SV2:** NGUYEN PHUONG CHINH · **SV3:** NGUYEN VAN TAI). Sản phẩm hướng tới nguyên mẫu web frontend nhiều trang, hỗ trợ bốn vai trò và sử dụng dữ liệu qua mock API.
 
 > **Trạng thái hiện tại:** Kho dự án đang ở bước khởi tạo tài liệu. Các màn hình, chức năng và cấu trúc bên dưới là phạm vi dự kiến, chưa phải danh sách tính năng đã hoàn thành. Chưa có backend, API hoặc tính năng AI thật.
 
