@@ -2,7 +2,7 @@
 
 Tài liệu này dựa trên [README.md](README.md) và đề bài CSE122. Mục đích là giúp nhóm phân công, triển khai và tích hợp được sản phẩm hoàn chỉnh, đồng thời mỗi thành viên hiểu và bảo vệ được phần mình làm.
 
-**Trạng thái:** Kế hoạch đề xuất, chưa phải tiến độ đã thực hiện. Tạm gọi ba thành viên là SV1, SV2, SV3. Lộ trình giả định có 6 tuần; nhóm thay bằng lịch thật sau khi biết hạn nộp và thời gian rảnh của từng người.
+**Trạng thái:** Kế hoạch triển khai của nhóm gồm 3 thành viên: **SV1 — PHAM BA CHUNG**, **SV2 — NGUYEN PHUONG CHINH**, **SV3 — NGUYEN VAN TAI**. Lộ trình giả định có 6 tuần; nhóm thay bằng lịch thật sau khi biết hạn nộp và thời gian rảnh của từng người.
 
 ## 1. Hướng triển khai chung
 
@@ -31,9 +31,9 @@ Chọn một nội dung xuyên suốt để tích hợp trước: **Giải tích
 
 | Thành viên | Vai trò chính | Nhiệm vụ nền tảng | Luồng phải tự giải thích/làm lại |
 | --- | --- | --- | --- |
-| SV1 | Khách và Sinh viên | Đồ thị Canvas/SVG, tương tác học tập, kiểm tra responsive phần học | Học bài → Làm bài → Nộp bài → Xem kết quả/tiến độ |
-| SV2 | Giảng viên | Hợp đồng dữ liệu, lớp mock API, quy tắc bài nộp/chấm điểm | Soạn/xuất bản → Giao bài → Chấm → Phản hồi/thống kê |
-| SV3 | Quản trị viên và trang dùng chung | Bố cục chung, điều hướng, đăng nhập/phân quyền mô phỏng, tích hợp/phát hành | Duyệt tài khoản → Gán vai trò → Quản lý khóa/chương → Xem báo cáo |
+| SV1 — **PHAM BA CHUNG** | Khách và Sinh viên | Đồ thị Canvas/SVG, tương tác học tập, kiểm tra responsive phần học | Học bài → Làm bài → Nộp bài → Xem kết quả/tiến độ |
+| SV2 — **NGUYEN PHUONG CHINH** | Giảng viên | Hợp đồng dữ liệu, lớp mock API, quy tắc bài nộp/chấm điểm | Soạn/xuất bản → Giao bài → Chấm → Phản hồi/thống kê |
+| SV3 — **NGUYEN VAN TAI** | Quản trị viên và trang dùng chung | Bố cục chung, điều hướng, đăng nhập/phân quyền mô phỏng, tích hợp/phát hành | Duyệt tài khoản → Gán vai trò → Quản lý khóa/chương → Xem báo cáo |
 
 Người phụ trách nền tảng có trách nhiệm thiết kế, hướng dẫn và review phần dùng chung. Từng thành viên vẫn phải tự viết phần gọi API, xử lý sự kiện và validation cho màn hình của mình.
 
@@ -41,9 +41,9 @@ Người phụ trách nền tảng có trách nhiệm thiết kế, hướng d�
 
 | Thành viên | Màn hình | Số trang |
 | --- | --- | ---: |
-| SV1 | `index.html`, `courses.html`, `gallery.html`, `lesson-view.html`, `practice.html`, `exam-taking.html`, `my-progress.html`, `flashcards.html` | 8 |
-| SV2 | `lesson-editor.html`, `assignment-manager.html`, `grading.html`, `class-stats.html`, `question-bank.html`, `notifications.html` | 6 |
-| SV3 | `admin-users.html`, `admin-courses.html`, `admin-dashboard.html`, `login.html`, `register.html`, `forgot-password.html`, `profile.html`, `settings.html`, `403.html`, `404.html` | 10 |
+| SV1 (PHAM BA CHUNG) | `index.html`, `courses.html`, `gallery.html`, `lesson-view.html`, `practice.html`, `exam-taking.html`, `my-progress.html`, `flashcards.html` | 8 |
+| SV2 (NGUYEN PHUONG CHINH) | `lesson-editor.html`, `assignment-manager.html`, `grading.html`, `class-stats.html`, `question-bank.html`, `notifications.html` | 6 |
+| SV3 (NGUYEN VAN TAI) | `admin-users.html`, `admin-courses.html`, `admin-dashboard.html`, `login.html`, `register.html`, `forgot-password.html`, `profile.html`, `settings.html`, `403.html`, `404.html` | 10 |
 
 Đây là điều chỉnh đề xuất so với phân công dùng chung trong README: chuyển `login.html`, `register.html`, `forgot-password.html` từ SV1 sang SV3. Lý do là SV1 có nhiều tương tác khó; SV3 có thể triển khai thống nhất luồng đăng ký với duyệt tài khoản. Nhóm cần cập nhật README và `docs/screen-list.md` khi chốt phương án này.
 
@@ -53,9 +53,9 @@ Không đánh giá công bằng chỉ theo số trang: đồ thị, bộ đếm 
 
 | Người viết | Reviewer chính | Trọng tâm review |
 | --- | --- | --- |
-| SV1 | SV2 | Đáp án, tính điểm, lưu bài, đồng hồ và liên kết dữ liệu |
-| SV2 | SV3 | CRUD, trạng thái, bố cục và tác động lên trang khác |
-| SV3 | SV1 | Điều hướng, quyền truy cập, biểu mẫu và responsive |
+| SV1 (PHAM BA CHUNG) | SV2 (NGUYEN PHUONG CHINH) | Đáp án, tính điểm, lưu bài, đồng hồ và liên kết dữ liệu |
+| SV2 (NGUYEN PHUONG CHINH) | SV3 (NGUYEN VAN TAI) | CRUD, trạng thái, bố cục và tác động lên trang khác |
+| SV3 (NGUYEN VAN TAI) | SV1 (PHAM BA CHUNG) | Điều hướng, quyền truy cập, biểu mẫu và responsive |
 
 Thay đổi lớp API cần SV2 xem; thay đổi bố cục hoặc đăng nhập cần SV3 xem; thay đổi mô phỏng toán cần SV1 xem. Reviewer phải chạy thử thay vì chỉ đọc diff. Nếu reviewer chính là người viết phần thay đổi, thành viên còn lại review.
 

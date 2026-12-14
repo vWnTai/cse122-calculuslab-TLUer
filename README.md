@@ -2,7 +2,7 @@
 
 **Hệ thống hỗ trợ giảng dạy và học tập môn Toán cao cấp**
 
-Đồ án học phần **Phát triển ứng dụng Web cơ bản – CSE122**, do nhóm **3 sinh viên** thực hiện. Sản phẩm hướng tới nguyên mẫu web frontend nhiều trang, hỗ trợ bốn vai trò và sử dụng dữ liệu qua mock API.
+Đồ án học phần **Phát triển ứng dụng Web cơ bản – CSE122**, do nhóm **3 sinh viên** thực hiện (**SV1:** PHAM BA CHUNG · **SV2:** NGUYEN PHUONG CHINH · **SV3:** NGUYEN VAN TAI). Sản phẩm hướng tới nguyên mẫu web frontend nhiều trang, hỗ trợ bốn vai trò và sử dụng dữ liệu qua mock API.
 
 > **Trạng thái hiện tại:** Kho dự án đang ở bước khởi tạo tài liệu. Các màn hình, chức năng và cấu trúc bên dưới là phạm vi dự kiến, chưa phải danh sách tính năng đã hoàn thành. Chưa có backend, API hoặc tính năng AI thật.
 
@@ -245,13 +245,11 @@ Từng màn hình cần thể hiện trạng thái phù hợp với nghiệp v�
 
 ## 9. Phân công nhóm
 
-Tên, mã sinh viên và liên hệ sẽ được nhóm điền khi chốt thành viên.
-
-| Thành viên | Phạm vi chính | Trách nhiệm chéo |
-| --- | --- | --- |
-| SV1 | Khách và Sinh viên | Một phần trang dùng chung, responsive |
-| SV2 | Giảng viên | JavaScript, dữ liệu/mock API, review PR |
-| SV3 | Quản trị viên | Tích hợp bố cục, điều hướng, dashboard, phát hành |
+| Mã vai trò | Họ và tên | Phạm vi chính | Trách nhiệm chéo |
+| --- | --- | --- | --- |
+| **SV1** | **PHAM BA CHUNG** | Khách và Sinh viên | Một phần trang dùng chung, responsive |
+| **SV2** | **NGUYEN PHUONG CHINH** | Giảng viên | JavaScript, dữ liệu/mock API, review PR |
+| **SV3** | **NGUYEN VAN TAI** | Quản trị viên | Tích hợp bố cục, điều hướng, dashboard, phát hành |
 
 Cả ba thành viên cùng chịu trách nhiệm về hệ thống thiết kế, khả năng tiếp cận, tương tác, responsive, tích hợp và chất lượng. Mỗi sinh viên phải tự hoàn thành ít nhất một luồng end-to-end với đủ **mockup → HTML → CSS → JavaScript → dữ liệu → responsive → nhánh Git → commit → PR → video OBS**.
 
