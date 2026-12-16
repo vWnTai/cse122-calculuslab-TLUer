@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="760" viewBox="0 0 1440 760" role="img" aria-labelledby="title">
+<title id="title">Sinh viên — Tiến độ của tôi — Desktop</title>
+<g font-family="Segoe UI, system-ui, Arial, sans-serif">
+<rect x="0" y="0" width="1440" height="760" fill="#F5F7FB"/>
+<rect x="0" y="0" width="1440" height="64" fill="#FFFFFF"/>
+<line x1="0" y1="64" x2="1440" y2="64" stroke="#DFE5EF"/>
+<rect x="40" y="16" width="32" height="32" rx="9" fill="#4338CA"/>
+<text x="56" y="39" text-anchor="middle" font-size="20" fill="#FFFFFF" font-weight="700">∫</text>
+<text x="82" y="38" font-size="18" fill="#17243B" font-weight="800">CalculusLab</text>
+<rect x="204" y="20" width="77" height="24" rx="12" fill="#F5F7FB"/><text x="214" y="36" font-size="11" fill="#5D6B82" font-weight="700">Sinh viên</text>
+<text x="319" y="37" font-size="13" fill="#5D6B82" font-weight="600">Khóa học</text>
+<text x="407" y="37" font-size="13" fill="#5D6B82" font-weight="600">Bài giảng</text>
+<text x="503" y="37" font-size="13" fill="#5D6B82" font-weight="600">Luyện tập</text>
+<text x="599" y="37" font-size="13" fill="#5D6B82" font-weight="600">Kiểm tra</text>
+<rect x="675" y="15" width="77" height="34" rx="8" fill="#EEEDFD"/>
+<text x="687" y="37" font-size="13" fill="#4338CA" font-weight="700">Tiến độ</text>
+<text x="768" y="37" font-size="13" fill="#5D6B82" font-weight="600">Thẻ công thức</text>
+<text x="1084" y="37" text-anchor="end" font-size="12" fill="#5D6B82" font-weight="600">Trần Văn An</text>
+<rect x="1096" y="15" width="114" height="34" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="1153.0" y="37.0" text-anchor="middle" font-size="12" fill="#17243B" font-weight="600">Thông báo 2</text>
+<rect x="1218" y="15" width="76" height="34" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="1256.0" y="37.0" text-anchor="middle" font-size="12" fill="#17243B" font-weight="600">Hồ sơ</text>
+<rect x="1302" y="15" width="98" height="34" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="1351.0" y="37.0" text-anchor="middle" font-size="12" fill="#17243B" font-weight="600">Đăng xuất</text>
+<text x="40" y="120" font-size="28" fill="#17243B" font-weight="800">Tiến độ của tôi</text>
+<text x="40" y="146" font-size="14" fill="#5D6B82">Mỗi bước học đều được ghi nhận.</text>
+<rect x="40" y="172" width="440" height="104" rx="16" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="62" y="202" font-size="12.5" fill="#5D6B82" font-weight="600">Bài đã học</text>
+<text x="62" y="240" font-size="28" fill="#17243B" font-weight="800">5</text>
+<text x="62" y="262" font-size="11.5" fill="#5D6B82">Giải tích 1 &amp; Giải tích 2</text>
+<rect x="500" y="172" width="440" height="104" rx="16" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="522" y="202" font-size="12.5" fill="#5D6B82" font-weight="600">Bài đã được chấm</text>
+<text x="522" y="240" font-size="28" fill="#17243B" font-weight="800">3</text>
+<text x="522" y="262" font-size="11.5" fill="#5D6B82">Đã có điểm &amp; phản hồi</text>
+<rect x="960" y="172" width="440" height="104" rx="16" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="982" y="202" font-size="12.5" fill="#5D6B82" font-weight="600">Điểm trung bình</text>
+<text x="982" y="240" font-size="28" fill="#17243B" font-weight="800">8,5 / 10</text>
+<text x="982" y="262" font-size="11.5" fill="#5D6B82">Tính từ các bài đã chấm</text>
+<rect x="40" y="298" width="1360" height="194" rx="16" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="64" y="334" font-size="19" fill="#17243B" font-weight="700">Tiến độ theo khóa học</text>
+<text x="64" y="366" font-size="13.5" fill="#5D6B82">Giải tích 1 — Hàm một biến số: 4 / 11 bài (36%)</text>
+<text x="64" y="394" font-size="13.5" fill="#5D6B82">Giải tích 2 — Hàm nhiều biến số: 1 / 9 bài (11%)</text>
+<rect x="64" y="414" width="134.0" height="38" rx="9" fill="#4338CA" stroke="#4338CA"/><text x="131.0" y="438.0" text-anchor="middle" font-size="13" fill="#FFFFFF" font-weight="600">Tiếp tục học</text>
+<rect x="40" y="512" width="1360" height="140" rx="16" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="64" y="548" font-size="19" fill="#17243B" font-weight="700">Lịch sử bài làm</text>
+<text x="64" y="580" font-size="13.5" fill="#5D6B82">Bài tập Đạo hàm và Tiếp tuyến · Bài tập · Đã chấm · 8,5 / 10 · Đúng phương pháp.</text>
+<text x="64" y="608" font-size="13.5" fill="#5D6B82">Bài tập Giới hạn &amp; Tích phân cơ bản · Bài tập · Bản nháp · Làm tiếp →</text>
+<line x1="40" y1="688" x2="1400" y2="688" stroke="#DFE5EF"/><text x="40" y="716" font-size="13" fill="#17243B" font-weight="700">∫ CalculusLab · Học hiểu, làm được.</text><text x="40" y="736" font-size="11.5" fill="#5D6B82">© Bản quyền nội dung học liệu số thuộc về TS. Nguyễn Đức Hậu (Giải tích 1) &amp; TS. Nguyễn Hữu Thọ (Giải tích 2) — Bộ môn Toán, Trường Đại học Thủy Lợi.</text><text x="1400" y="722" text-anchor="end" font-size="13" fill="#4338CA" font-weight="600">Trang chủ</text>
+</g>
+</svg>

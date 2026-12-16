@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1150" viewBox="0 0 1440 1150" role="img" aria-labelledby="title">
+<title id="title">Khách — Trang chủ CalculusLab — Desktop</title>
+<g font-family="Segoe UI, system-ui, Arial, sans-serif">
+<rect x="0" y="0" width="1440" height="1150" fill="#F5F7FB"/>
+<rect x="0" y="0" width="1440" height="64" fill="#FFFFFF"/>
+<line x1="0" y1="64" x2="1440" y2="64" stroke="#DFE5EF"/>
+<rect x="40" y="16" width="32" height="32" rx="9" fill="#4338CA"/>
+<text x="56" y="39" text-anchor="middle" font-size="20" fill="#FFFFFF" font-weight="700">∫</text>
+<text x="82" y="38" font-size="18" fill="#17243B" font-weight="800">CalculusLab</text>
+<rect x="204" y="20" width="134" height="24" rx="12" fill="#F5F7FB"/><text x="214" y="36" font-size="11" fill="#5D6B82" font-weight="700">Khám phá Giải tích</text>
+<rect x="364" y="15" width="92" height="34" rx="8" fill="#EEEDFD"/>
+<text x="376" y="37" font-size="13" fill="#4338CA" font-weight="700">Trang chủ</text>
+<text x="472" y="37" font-size="13" fill="#5D6B82" font-weight="600">Khóa học</text>
+<text x="560" y="37" font-size="13" fill="#5D6B82" font-weight="600">Gallery đồ thị</text>
+<rect x="1188" y="15" width="100" height="34" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="1238.0" y="37.0" text-anchor="middle" font-size="12" fill="#17243B" font-weight="600">Đăng nhập</text>
+<rect x="1298" y="15" width="102" height="34" rx="9" fill="#4338CA" stroke="#4338CA"/><text x="1349.0" y="37.0" text-anchor="middle" font-size="12" fill="#FFFFFF" font-weight="600">Đăng ký</text>
+<text x="80" y="138" font-size="12" fill="#4338CA" font-weight="800" letter-spacing="1.4">KHÔNG GIAN HỌC GIẢI TÍCH</text>
+<text x="80" y="198" font-size="48" fill="#17243B" font-weight="800">Nhìn thấy toán học.</text>
+<text x="80" y="254" font-size="48" fill="#17243B" font-weight="800">Hiểu sâu từng bước.</text>
+<text x="80" y="298" font-size="16" fill="#5D6B82">Khám phá ý nghĩa của giới hạn, đạo hàm và tích phân qua đồ thị tương tác.</text>
+<text x="80" y="324" font-size="16" fill="#5D6B82">Luyện tập, nhận phản hồi và theo dõi từng tiến bộ.</text>
+<rect x="80" y="352" width="190" height="44" rx="9" fill="#4338CA" stroke="#4338CA"/><text x="175.0" y="379.0" text-anchor="middle" font-size="14" fill="#FFFFFF" font-weight="600">Khám phá khóa học</text>
+<rect x="284" y="352" width="168" height="44" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="368.0" y="379.0" text-anchor="middle" font-size="14" fill="#17243B" font-weight="600">Thử phòng đồ thị</text>
+<text x="80" y="432" font-size="14" fill="#5D6B82">Giải tích 1 &amp; 2 · Dành cho sinh viên đại học</text>
+<g transform="translate(760, 108) rotate(1)">
+<rect x="0" y="0" width="580" height="350" rx="22" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="24" y="34" font-size="12" fill="#4338CA" font-weight="800" letter-spacing="1.2">ĐẠO HÀM TRONG MỘT HÌNH VẼ</text>
+<rect x="24" y="48" width="532" height="240" rx="12" fill="#FBFCFF" stroke="#E5EBF4"/>
+<line x1="48" y1="242" x2="534" y2="242" stroke="#8D9CB5" stroke-width="1.4"/>
+<line x1="290" y1="60" x2="290" y2="274" stroke="#8D9CB5" stroke-width="1.4"/>
+<text x="528" y="258" text-anchor="end" font-size="12" fill="#5D6B82" font-style="italic">x</text>
+<text x="300" y="72" font-size="12" fill="#5D6B82" font-style="italic">y</text>
+<text x="278" y="258" text-anchor="end" font-size="12" fill="#5D6B82" font-style="italic">O</text>
+<path d="M130 62 Q290 422 450 62" fill="none" stroke="#4338CA" stroke-width="4"/>
+<rect x="172" y="68" width="96" height="28" rx="9" fill="#FFFFFF" stroke="#4338CA"/>
+<text x="220" y="87" text-anchor="middle" font-size="14" fill="#4338CA" font-weight="700">f(x) = x²</text>
+<line x1="306" y1="268" x2="434" y2="108" stroke="#B56813" stroke-width="3" stroke-dasharray="8 6"/>
+<circle cx="370" cy="188" r="14" fill="#4338CA" opacity="0.18"/>
+<circle cx="370" cy="188" r="6.5" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
+<text x="394" y="194" font-size="16" fill="#4338CA" font-weight="700">f′(a)</text>
+<rect x="24" y="302" width="146" height="28" rx="14" fill="#EEEDFD"/>
+<text x="97" y="320" text-anchor="middle" font-size="12" fill="#4338CA" font-weight="700">Học bằng khám phá</text>
+<text x="556" y="320" text-anchor="end" font-size="12" fill="#5D6B82" font-weight="600">f(x) = x² · Tiếp tuyến</text>
+</g>
+<rect x="80" y="510" width="410" height="176" rx="16" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="104" y="556" font-size="28" fill="#4338CA" font-weight="800">∂</text>
+<text x="104" y="592" font-size="19" fill="#17243B" font-weight="700">Đồ thị tương tác</text>
+<text x="104" y="622" font-size="13.5" fill="#5D6B82">Kéo tham số, xem tiếp tuyến và tổng Riemann</text>
+<text x="104" y="643" font-size="13.5" fill="#5D6B82">thay đổi theo từng thao tác.</text>
+<rect x="514" y="510" width="410" height="176" rx="16" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="538" y="556" font-size="28" fill="#4338CA" font-weight="800">≡</text>
+<text x="538" y="592" font-size="19" fill="#17243B" font-weight="700">Lời giải từng bước</text>
+<text x="538" y="622" font-size="13.5" fill="#5D6B82">Đi từ công thức đến lập luận. Chủ động tiến và</text>
+<text x="538" y="643" font-size="13.5" fill="#5D6B82">lùi qua từng bước giải.</text>
+<rect x="948" y="510" width="410" height="176" rx="16" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="972" y="556" font-size="28" fill="#4338CA" font-weight="800">∫</text>
+<text x="972" y="592" font-size="19" fill="#17243B" font-weight="700">Luyện tập có phản hồi</text>
+<text x="972" y="622" font-size="13.5" fill="#5D6B82">Làm bài trực tuyến hoặc nộp ảnh bài giải trên</text>
+<text x="972" y="643" font-size="13.5" fill="#5D6B82">giấy để giảng viên chấm.</text>
+<text x="80" y="742" font-size="12" fill="#4338CA" font-weight="800">LỘ TRÌNH HỌC TẬP</text>
+<text x="80" y="776" font-size="26" fill="#17243B" font-weight="800">Bắt đầu từ nền tảng</text>
+<rect x="1210" y="744" width="150" height="38" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="1285.0" y="768.0" text-anchor="middle" font-size="13" fill="#17243B" font-weight="600">Tất cả khóa học</text>
+<rect x="80" y="800" width="630" height="252" rx="16" fill="#FFFFFF" stroke="#DFE5EF"/>
+<rect x="100" y="818" width="590" height="56" rx="12" fill="#EEEDFD"/>
+<text x="118" y="852" font-size="18" fill="#4338CA" font-weight="800">MATH101</text>
+<text x="666" y="852" text-anchor="end" font-size="22" fill="#4338CA" font-weight="800">∫</text>
+<rect x="100" y="886" width="77" height="22" rx="11" fill="#E8F5EE"/><text x="110" y="900" font-size="11" fill="#146C52" font-weight="700">Hoạt động</text>
+<text x="100" y="932" font-size="18" fill="#17243B" font-weight="700">Giải tích 1 — Hàm một biến số</text>
+<text x="100" y="956" font-size="13" fill="#5D6B82">Giới hạn, tính liên tục, phép tính vi phân, tiếp tuyến, tích phân xác định và chuỗi số.</text>
+<text x="100" y="982" font-size="12" fill="#5D6B82">HK1 2026-2027</text>
+<rect x="100" y="998" width="168" height="38" rx="9" fill="#4338CA" stroke="#4338CA"/><text x="184.0" y="1022.0" text-anchor="middle" font-size="13" fill="#FFFFFF" font-weight="600">Xem chương trình</text>
+<rect x="730" y="800" width="630" height="252" rx="16" fill="#FFFFFF" stroke="#DFE5EF"/>
+<rect x="750" y="818" width="590" height="56" rx="12" fill="#EEEDFD"/>
+<text x="768" y="852" font-size="18" fill="#4338CA" font-weight="800">MATH102</text>
+<text x="1316" y="852" text-anchor="end" font-size="22" fill="#4338CA" font-weight="800">∫</text>
+<rect x="750" y="886" width="77" height="22" rx="11" fill="#E8F5EE"/><text x="760" y="900" font-size="11" fill="#146C52" font-weight="700">Hoạt động</text>
+<text x="750" y="932" font-size="18" fill="#17243B" font-weight="700">Giải tích 2 — Hàm nhiều biến số</text>
+<text x="750" y="956" font-size="13" fill="#5D6B82">Mặt bậc hai trong R3, đạo hàm riêng, gradient, cực trị Hessian, tích phân bội hai và Green.</text>
+<text x="750" y="982" font-size="12" fill="#5D6B82">HK2 2026-2027</text>
+<rect x="750" y="998" width="168" height="38" rx="9" fill="#4338CA" stroke="#4338CA"/><text x="834.0" y="1022.0" text-anchor="middle" font-size="13" fill="#FFFFFF" font-weight="600">Xem chương trình</text>
+<line x1="40" y1="1080" x2="1400" y2="1080" stroke="#DFE5EF"/><text x="40" y="1108" font-size="13" fill="#17243B" font-weight="700">∫ CalculusLab · Học hiểu, làm được.</text><text x="40" y="1128" font-size="11.5" fill="#5D6B82">© Bản quyền nội dung học liệu số thuộc về TS. Nguyễn Đức Hậu (Giải tích 1) &amp; TS. Nguyễn Hữu Thọ (Giải tích 2) — Bộ môn Toán, Trường Đại học Thủy Lợi.</text><text x="1400" y="1114" text-anchor="end" font-size="13" fill="#4338CA" font-weight="600">Trang chủ</text>
+</g>
+</svg>

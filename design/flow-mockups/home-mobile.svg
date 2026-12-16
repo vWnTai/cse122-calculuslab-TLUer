@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="872" viewBox="0 0 390 872" role="img" aria-labelledby="title">
+<title id="title">Khách — Trang chủ CalculusLab — Mobile</title>
+<g font-family="Segoe UI, system-ui, Arial, sans-serif">
+<rect x="0" y="0" width="390" height="872" fill="#F5F7FB"/>
+<rect x="0" y="0" width="390" height="58" fill="#FFFFFF"/>
+<line x1="0" y1="58" x2="390" y2="58" stroke="#DFE5EF"/>
+<rect x="16" y="14" width="30" height="30" rx="8" fill="#4338CA"/>
+<text x="31" y="35" text-anchor="middle" font-size="18" fill="#FFFFFF" font-weight="700">∫</text>
+<text x="54" y="35" font-size="16" fill="#17243B" font-weight="800">CalculusLab</text>
+<rect x="212" y="13" width="86" height="32" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="255.0" y="34.0" text-anchor="middle" font-size="11" fill="#17243B" font-weight="600">Đăng nhập</text>
+<rect x="306" y="13" width="68" height="32" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="340.0" y="34.0" text-anchor="middle" font-size="11" fill="#17243B" font-weight="600">Menu</text>
+<text x="16" y="88" font-size="11" fill="#4338CA" font-weight="800">KHÔNG GIAN HỌC GIẢI TÍCH</text>
+<text x="16" y="126" font-size="30" fill="#17243B" font-weight="800">Nhìn thấy toán học.</text>
+<text x="16" y="162" font-size="30" fill="#17243B" font-weight="800">Hiểu sâu từng bước.</text>
+<text x="16" y="192" font-size="13" fill="#5D6B82">Khám phá giới hạn, đạo hàm và tích phân qua đồ thị tương tác.</text>
+<rect x="16" y="210" width="174" height="40" rx="9" fill="#4338CA" stroke="#4338CA"/><text x="103.0" y="235.0" text-anchor="middle" font-size="13" fill="#FFFFFF" font-weight="600">Khám phá khóa học</text>
+<rect x="200" y="210" width="174" height="40" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="287.0" y="235.0" text-anchor="middle" font-size="13" fill="#17243B" font-weight="600">Thử phòng đồ thị</text>
+<rect x="16" y="268" width="358" height="252" rx="18" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="32" y="294" font-size="11" fill="#4338CA" font-weight="800">ĐẠO HÀM TRONG MỘT HÌNH VẼ</text>
+<rect x="32" y="306" width="326" height="162" rx="10" fill="#FBFCFF" stroke="#E5EBF4"/>
+<path d="M90 318 Q195 540 300 318" fill="none" stroke="#4338CA" stroke-width="3.2"/>
+<rect x="116" y="318" width="82" height="24" rx="7" fill="#FFFFFF" stroke="#4338CA"/>
+<text x="157" y="334" text-anchor="middle" font-size="12" fill="#4338CA" font-weight="700">f(x) = x²</text>
+<line x1="205" y1="454" x2="295" y2="342" stroke="#B56813" stroke-width="2.5" stroke-dasharray="6 4"/>
+<circle cx="248" cy="400" r="5.5" fill="#4338CA"/>
+<text x="260" y="396" font-size="13" fill="#4338CA" font-weight="700">f′(a)</text>
+<rect x="32" y="480" width="128" height="24" rx="12" fill="#EEEDFD"/>
+<text x="96" y="496" text-anchor="middle" font-size="11" fill="#4338CA" font-weight="700">Học bằng khám phá</text>
+<text x="358" y="496" text-anchor="end" font-size="11" fill="#5D6B82">f(x) = x² · Tiếp tuyến</text>
+<rect x="16" y="538" width="358" height="72" rx="12" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="34" y="580" font-size="22" fill="#4338CA" font-weight="800">∂</text>
+<text x="72" y="576" font-size="15" fill="#17243B" font-weight="700">Đồ thị tương tác</text>
+<text x="72" y="596" font-size="12" fill="#5D6B82">Giải tích 1 &amp; 2 · Trực quan, dễ hiểu</text>
+<rect x="16" y="622" width="358" height="72" rx="12" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="34" y="664" font-size="22" fill="#4338CA" font-weight="800">≡</text>
+<text x="72" y="660" font-size="15" fill="#17243B" font-weight="700">Lời giải từng bước</text>
+<text x="72" y="680" font-size="12" fill="#5D6B82">Giải tích 1 &amp; 2 · Trực quan, dễ hiểu</text>
+<rect x="16" y="706" width="358" height="72" rx="12" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="34" y="748" font-size="22" fill="#4338CA" font-weight="800">∫</text>
+<text x="72" y="744" font-size="15" fill="#17243B" font-weight="700">Luyện tập có phản hồi</text>
+<text x="72" y="764" font-size="12" fill="#5D6B82">Giải tích 1 &amp; 2 · Trực quan, dễ hiểu</text>
+<line x1="16" y1="810" x2="374" y2="810" stroke="#DFE5EF"/><text x="16" y="834" font-size="12" fill="#17243B" font-weight="700">∫ CalculusLab · Học hiểu, làm được.</text><text x="16" y="852" font-size="10.5" fill="#5D6B82">© Học liệu số Bộ môn Toán — Trường Đại học Thủy Lợi.</text>
+</g>
+</svg>

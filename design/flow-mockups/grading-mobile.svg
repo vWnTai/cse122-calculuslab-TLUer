@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="502" viewBox="0 0 390 502" role="img" aria-labelledby="title">
+<title id="title">Giảng viên — Bài làm của Trần Văn An — Mobile</title>
+<g font-family="Segoe UI, system-ui, Arial, sans-serif">
+<rect x="0" y="0" width="390" height="502" fill="#F5F7FB"/>
+<rect x="0" y="0" width="390" height="58" fill="#FFFFFF"/>
+<line x1="0" y1="58" x2="390" y2="58" stroke="#DFE5EF"/>
+<rect x="16" y="14" width="30" height="30" rx="8" fill="#4338CA"/>
+<text x="31" y="35" text-anchor="middle" font-size="18" fill="#FFFFFF" font-weight="700">∫</text>
+<text x="54" y="35" font-size="16" fill="#17243B" font-weight="800">CalculusLab</text>
+<rect x="194" y="13" width="46" height="32" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="217.0" y="34.0" text-anchor="middle" font-size="11" fill="#17243B" font-weight="600">TB 2</text>
+<rect x="246" y="13" width="56" height="32" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="274.0" y="34.0" text-anchor="middle" font-size="11" fill="#17243B" font-weight="600">Hồ sơ</text>
+<rect x="308" y="13" width="66" height="32" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="341.0" y="34.0" text-anchor="middle" font-size="11" fill="#17243B" font-weight="600">Menu</text>
+<text x="16" y="92" font-size="21" fill="#17243B" font-weight="800">Bài làm của Trần Văn An</text>
+<text x="16" y="114" font-size="12" fill="#5D6B82">Mã SV: 2451060101 · Đọc câu trả lời, xem ảnh phóng t</text>
+<rect x="16" y="132" width="358" height="136" rx="14" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="30" y="162" font-size="15.5" fill="#17243B" font-weight="700">Câu trả lời &amp; Ảnh bài giải đính kèm</text>
+<text x="30" y="192" font-size="12" fill="#5D6B82">Câu 1 (Trắc nghiệm · 2đ): Đáp án sinh viên chọn: 2</text>
+<text x="30" y="216" font-size="12" fill="#5D6B82">Câu 3 (Tự luận · 4đ): Đặt u = x, dv = eˣ dx ⇒ du =</text>
+<text x="30" y="240" font-size="12" fill="#5D6B82">Ảnh bài giải đính kèm (IndexedDB): bai-giai-tich-p</text>
+<rect x="16" y="282" width="358" height="134" rx="14" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="30" y="310" font-size="15" fill="#17243B" font-weight="700">Chấm tự luận</text>
+<text x="30" y="340" font-size="12" fill="#5D6B82">Trắc nghiệm: 4 / 10</text>
+<text x="30" y="364" font-size="12" fill="#5D6B82">Điểm tự luận tối đa: 6,00</text>
+<text x="30" y="388" font-size="12" fill="#5D6B82">Giảng viên tự đọc bài và ảnh (không có AI chấm ảnh</text>
+<line x1="16" y1="440" x2="374" y2="440" stroke="#DFE5EF"/><text x="16" y="464" font-size="12" fill="#17243B" font-weight="700">∫ CalculusLab · Học hiểu, làm được.</text><text x="16" y="482" font-size="10.5" fill="#5D6B82">© Học liệu số Bộ môn Toán — Trường Đại học Thủy Lợi.</text>
+</g>
+</svg>
