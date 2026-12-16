@@ -2,7 +2,7 @@
 
 **Hệ thống hỗ trợ giảng dạy và học tập môn Toán cao cấp**
 
-Đồ án học phần **Phát triển ứng dụng Web cơ bản – CSE122**, do nhóm **3 sinh viên** thực hiện. Sản phẩm hướng tới nguyên mẫu web frontend nhiều trang, hỗ trợ bốn vai trò và sử dụng dữ liệu qua mock API.
+Đồ án học phần **Phát triển ứng dụng Web cơ bản – CSE122**, do nhóm **3 sinh viên** thực hiện (**SV1:** PHAM BA CHUNG · **SV2:** NGUYEN PHUONG CHINH · **SV3:** NGUYEN VAN TAI). Sản phẩm hướng tới nguyên mẫu web frontend nhiều trang, hỗ trợ bốn vai trò và sử dụng dữ liệu qua mock API.
 
 > **Trạng thái hiện tại:** Kho dự án đang ở bước khởi tạo tài liệu. Các màn hình, chức năng và cấu trúc bên dưới là phạm vi dự kiến, chưa phải danh sách tính năng đã hoàn thành. Chưa có backend, API hoặc tính năng AI thật.
 
@@ -57,37 +57,37 @@ Bảng dưới đây là cơ sở để nhóm duyệt trước khi viết mã. T
 
 | Tệp | Màn hình | CRUD | Chức năng chính | Phụ trách |
 | --- | --- | --- | --- | --- |
-| `index.html` | Trang chủ | R | Giới thiệu sản phẩm, khóa học, bài giảng mẫu, CTA đăng ký | SV1 |
-| `courses.html` | Danh sách khóa học | R/C | Lọc theo học kỳ, xem đề cương, đăng ký học | SV1 |
-| `gallery.html` | Gallery công khai | R | Xem đồ thị minh họa, phóng to, tooltip | SV1 |
+| `index.html` | Trang chủ | R | Giới thiệu sản phẩm, khóa học, bài giảng mẫu, CTA đăng ký | CHUNG |
+| `courses.html` | Danh sách khóa học | R/C | Lọc theo học kỳ, xem đề cương, đăng ký học | CHUNG |
+| `gallery.html` | Gallery công khai | R | Xem đồ thị minh họa, phóng to, tooltip | CHUNG |
 
 ### Sinh viên
 
 | Tệp | Màn hình | CRUD | Chức năng chính | Phụ trách |
 | --- | --- | --- | --- | --- |
-| `lesson-view.html` | Học bài tương tác | R/U | Đồ thị động, mô phỏng hình học, đánh dấu đã học | SV1 |
-| `practice.html` | Làm bài tập | R/C/U | Trắc nghiệm/tự luận, lưu bài làm, nộp bài, lời giải từng bước | SV1 |
-| `exam-taking.html` | Làm đề kiểm tra | R/C | Đếm giờ, nộp bài, tự nộp khi hết giờ, xem kết quả theo loại câu hỏi | SV1 |
-| `my-progress.html` | Bảng điểm và tiến độ | R | Điểm, lịch sử làm bài, phản hồi, biểu đồ tiến độ | SV1 |
-| `flashcards.html` | Thẻ công thức | R | Lật thẻ công thức, ví dụ và câu đố nhanh | SV1 |
+| `lesson-view.html` | Học bài tương tác | R/U | Đồ thị động, mô phỏng hình học, đánh dấu đã học | CHUNG |
+| `practice.html` | Làm bài tập | R/C/U | Trắc nghiệm/tự luận, lưu bài làm, nộp bài, lời giải từng bước | CHUNG |
+| `exam-taking.html` | Làm đề kiểm tra | R/C | Đếm giờ, nộp bài, tự nộp khi hết giờ, xem kết quả theo loại câu hỏi | CHUNG |
+| `my-progress.html` | Bảng điểm và tiến độ | R | Điểm, lịch sử làm bài, phản hồi, biểu đồ tiến độ | CHUNG |
+| `flashcards.html` | Thẻ công thức | R | Lật thẻ công thức, ví dụ và câu đố nhanh | CHUNG |
 
 ### Giảng viên
 
 | Tệp | Màn hình | CRUD | Chức năng chính | Phụ trách |
 | --- | --- | --- | --- | --- |
-| `lesson-editor.html` | Soạn bài giảng | C/R/U/D | Soạn nội dung, nhúng đồ thị, lưu nháp, xuất bản/đóng | SV2 |
-| `assignment-manager.html` | Quản lý bài tập và đề | C/R/U/D | Tạo/sửa bài tập, chọn câu hỏi, đặt hạn/thời lượng, đóng hoặc hủy | SV2 |
-| `grading.html` | Chấm bài | R/U | Chấm tự luận, nhận xét, phản hồi và cảnh báo học tập | SV2 |
-| `class-stats.html` | Thống kê lớp | R | Phân bố điểm, độ khó câu hỏi, sinh viên cần hỗ trợ | SV2 |
-| `question-bank.html` | Ngân hàng câu hỏi | C/R/U/D | Câu hỏi trắc nghiệm/tự luận, chủ đề, độ khó, lưu trữ | SV2 |
+| `lesson-editor.html` | Soạn bài giảng | C/R/U/D | Soạn nội dung, nhúng đồ thị, lưu nháp, xuất bản/đóng | CHINH |
+| `assignment-manager.html` | Quản lý bài tập và đề | C/R/U/D | Tạo/sửa bài tập, chọn câu hỏi, đặt hạn/thời lượng, đóng hoặc hủy | CHINH |
+| `grading.html` | Chấm bài | R/U | Chấm tự luận, nhận xét, phản hồi và cảnh báo học tập | CHINH |
+| `class-stats.html` | Thống kê lớp | R | Phân bố điểm, độ khó câu hỏi, sinh viên cần hỗ trợ | CHINH |
+| `question-bank.html` | Ngân hàng câu hỏi | C/R/U/D | Câu hỏi trắc nghiệm/tự luận, chủ đề, độ khó, lưu trữ | CHINH |
 
 ### Quản trị viên
 
 | Tệp | Màn hình | CRUD | Chức năng chính | Phụ trách |
 | --- | --- | --- | --- | --- |
-| `admin-users.html` | Quản lý tài khoản | C/R/U/D | Tạo/duyệt/từ chối tài khoản, gán vai trò, vô hiệu hóa | SV3 |
-| `admin-courses.html` | Quản lý khóa và chương | C/R/U/D | Tạo/sửa khóa, quản lý chương, sắp xếp bài, lưu trữ | SV3 |
-| `admin-dashboard.html` | Bảng điều khiển admin | R/U | Báo cáo tổng, số người dùng, học liệu hoạt động, cấu hình | SV3 |
+| `admin-users.html` | Quản lý tài khoản | C/R/U/D | Tạo/duyệt/từ chối tài khoản, gán vai trò, vô hiệu hóa | TAI |
+| `admin-courses.html` | Quản lý khóa và chương | C/R/U/D | Tạo/sửa khóa, quản lý chương, sắp xếp bài, lưu trữ | TAI |
+| `admin-dashboard.html` | Bảng điều khiển admin | R/U | Báo cáo tổng, số người dùng, học liệu hoạt động, cấu hình | TAI |
 
 ### Màn hình dùng chung
 
@@ -95,14 +95,14 @@ Phân công dưới đây là đề xuất để nhóm chốt trong bảng kiể
 
 | Tệp | Mục đích | Thao tác/trạng thái | Phụ trách dự kiến |
 | --- | --- | --- | --- |
-| `login.html` | Đăng nhập | Kiểm tra biểu mẫu, sai thông tin, tài khoản vô hiệu hóa | SV1 |
-| `register.html` | Đăng ký | Tạo yêu cầu tài khoản, kiểm tra dữ liệu, chờ duyệt | SV1 |
-| `forgot-password.html` | Quên mật khẩu | Mô phỏng yêu cầu khôi phục và thông báo kết quả | SV1 |
-| `profile.html` | Hồ sơ cá nhân | Xem/sửa thông tin, kiểm tra biểu mẫu | SV3 |
-| `settings.html` | Cài đặt | Lưu tùy chọn giao diện và thông báo | SV3 |
-| `notifications.html` | Thông báo | Xem, đánh dấu đã đọc, trạng thái rỗng | SV2 |
-| `403.html` | Không có quyền | Giải thích và điều hướng về trang phù hợp | SV3 |
-| `404.html` | Không tìm thấy | Hướng dẫn quay lại trang chủ | SV3 |
+| `login.html` | Đăng nhập | Kiểm tra biểu mẫu, sai thông tin, tài khoản vô hiệu hóa | CHUNG |
+| `register.html` | Đăng ký | Tạo yêu cầu tài khoản, kiểm tra dữ liệu, chờ duyệt | CHUNG |
+| `forgot-password.html` | Quên mật khẩu | Mô phỏng yêu cầu khôi phục và thông báo kết quả | CHUNG |
+| `profile.html` | Hồ sơ cá nhân | Xem/sửa thông tin, kiểm tra biểu mẫu | TAI |
+| `settings.html` | Cài đặt | Lưu tùy chọn giao diện và thông báo | TAI |
+| `notifications.html` | Thông báo | Xem, đánh dấu đã đọc, trạng thái rỗng | CHINH |
+| `403.html` | Không có quyền | Giải thích và điều hướng về trang phù hợp | TAI |
+| `404.html` | Không tìm thấy | Hướng dẫn quay lại trang chủ | TAI |
 
 Danh sách hiện có **24 màn hình dự kiến**, gồm 16 màn hình theo vai trò và 8 màn hình dùng chung bổ sung. Mỗi màn hình thực tế được duyệt cần một video OBS riêng.
 
@@ -245,13 +245,11 @@ Từng màn hình cần thể hiện trạng thái phù hợp với nghiệp v�
 
 ## 9. Phân công nhóm
 
-Tên, mã sinh viên và liên hệ sẽ được nhóm điền khi chốt thành viên.
-
-| Thành viên | Phạm vi chính | Trách nhiệm chéo |
-| --- | --- | --- |
-| SV1 | Khách và Sinh viên | Một phần trang dùng chung, responsive |
-| SV2 | Giảng viên | JavaScript, dữ liệu/mock API, review PR |
-| SV3 | Quản trị viên | Tích hợp bố cục, điều hướng, dashboard, phát hành |
+| Mã vai trò | Họ và tên | Phạm vi chính | Trách nhiệm chéo |
+| --- | --- | --- | --- |
+| **SV1** | **PHAM BA CHUNG** | Khách và Sinh viên | Một phần trang dùng chung, responsive |
+| **SV2** | **NGUYEN PHUONG CHINH** | Giảng viên | JavaScript, dữ liệu/mock API, review PR |
+| **SV3** | **NGUYEN VAN TAI** | Quản trị viên | Tích hợp bố cục, điều hướng, dashboard, phát hành |
 
 Cả ba thành viên cùng chịu trách nhiệm về hệ thống thiết kế, khả năng tiếp cận, tương tác, responsive, tích hợp và chất lượng. Mỗi sinh viên phải tự hoàn thành ít nhất một luồng end-to-end với đủ **mockup → HTML → CSS → JavaScript → dữ liệu → responsive → nhánh Git → commit → PR → video OBS**.
 
@@ -295,7 +293,7 @@ Trước khi code cần có sơ đồ trang, luồng người dùng, bảng ki�
 6. Commit thay đổi, giải thích task/nhánh/commit liên quan.
 7. Làm lại thao tác theo yêu cầu của giảng viên hoặc nhóm.
 
-Tên video: `SV1-01-screen-name.mp4`, `SV2-01-screen-name.mp4`, `SV3-01-screen-name.mp4`.
+Tên video: `CHUNG-01-screen-name.mp4`, `CHINH-01-screen-name.mp4`, `TAI-01-screen-name.mp4`.
 
 Nhóm cần chuẩn bị khả năng sửa trong 5–10 phút khi bảo vệ: thêm bộ lọc, đổi bảng sang card, thêm trường và validation, xử lý API rỗng hoặc điều chỉnh responsive.
 
@@ -346,7 +344,7 @@ Thang điểm có thể được giảng viên điều chỉnh theo học kỳ.
 | --- | --- |
 | GitHub | Chưa bổ sung liên kết kho từ xa |
 | Website demo | Chưa triển khai |
-| Figma/Canva | Chưa bổ sung |
+| Figma/Canva | [CalculusLab — CSE122 (Figma)](https://www.figma.com/design/5BXT77TaozMsCn3yjxPcMJ) |
 | Trello/Jira/Notion | Chưa bổ sung |
 | Thư mục video OBS | Chưa bổ sung |
 

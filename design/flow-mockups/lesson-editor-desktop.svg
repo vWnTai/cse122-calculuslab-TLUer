@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="874" viewBox="0 0 1440 874" role="img" aria-labelledby="title">
+<title id="title">Giảng viên — Soạn bài giảng — Desktop</title>
+<g font-family="Segoe UI, system-ui, Arial, sans-serif">
+<rect x="0" y="0" width="1440" height="874" fill="#F5F7FB"/>
+<rect x="0" y="0" width="1440" height="64" fill="#FFFFFF"/>
+<line x1="0" y1="64" x2="1440" y2="64" stroke="#DFE5EF"/>
+<rect x="40" y="16" width="32" height="32" rx="9" fill="#4338CA"/>
+<text x="56" y="39" text-anchor="middle" font-size="20" fill="#FFFFFF" font-weight="700">∫</text>
+<text x="82" y="38" font-size="18" fill="#17243B" font-weight="800">CalculusLab</text>
+<rect x="204" y="20" width="83" height="24" rx="12" fill="#F5F7FB"/><text x="214" y="36" font-size="11" fill="#5D6B82" font-weight="700">Giảng viên</text>
+<rect x="313" y="15" width="92" height="34" rx="8" fill="#EEEDFD"/>
+<text x="325" y="37" font-size="13" fill="#4338CA" font-weight="700">Bài giảng</text>
+<text x="421" y="37" font-size="13" fill="#5D6B82" font-weight="600">Bài tập &amp; đề</text>
+<text x="540" y="37" font-size="13" fill="#5D6B82" font-weight="600">Ngân hàng câu hỏi</text>
+<text x="697" y="37" font-size="13" fill="#5D6B82" font-weight="600">Chấm bài</text>
+<text x="785" y="37" font-size="13" fill="#5D6B82" font-weight="600">Thống kê lớp</text>
+<text x="1084" y="37" text-anchor="end" font-size="12" fill="#5D6B82" font-weight="600">TS. Nguyễn Đức Hậu</text>
+<rect x="1096" y="15" width="114" height="34" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="1153.0" y="37.0" text-anchor="middle" font-size="12" fill="#17243B" font-weight="600">Thông báo 2</text>
+<rect x="1218" y="15" width="76" height="34" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="1256.0" y="37.0" text-anchor="middle" font-size="12" fill="#17243B" font-weight="600">Hồ sơ</text>
+<rect x="1302" y="15" width="98" height="34" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="1351.0" y="37.0" text-anchor="middle" font-size="12" fill="#17243B" font-weight="600">Đăng xuất</text>
+<text x="40" y="120" font-size="28" fill="#17243B" font-weight="800">Soạn bài giảng</text>
+<text x="40" y="146" font-size="14" fill="#5D6B82">Kiểm tra nội dung và đồ thị trước khi xuất bản.</text>
+<rect x="1260" y="102" width="140" height="40" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="1330.0" y="127.0" text-anchor="middle" font-size="13" fill="#17243B" font-weight="600">Về danh sách</text>
+<rect x="40" y="176" width="664" height="596" rx="16" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="64" y="211" font-size="13" fill="#17243B" font-weight="600">Tên bài giảng *</text>
+<rect x="64" y="220" width="616" height="40" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="76" y="244" font-size="13" fill="#17243B">2.1–2.2. Tiếp tuyến, Vận tốc &amp; Đạo hàm</text>
+<text x="64" y="285" font-size="13" fill="#17243B" font-weight="600">Khóa học *</text>
+<rect x="64" y="294" width="300" height="40" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="76" y="318" font-size="13" fill="#17243B">Giải tích 1 — Hàm một biến số ▾</text>
+<text x="380" y="285" font-size="13" fill="#17243B" font-weight="600">Chương *</text>
+<rect x="380" y="294" width="300" height="40" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="392" y="318" font-size="13" fill="#17243B">Chương 2: Phép tính vi phân ▾</text>
+<text x="64" y="359" font-size="13" fill="#17243B" font-weight="600">Mục tiêu / tóm tắt</text>
+<rect x="64" y="368" width="616" height="40" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="76" y="392" font-size="13" fill="#17243B">Ý nghĩa hình học tiếp tuyến và vận tốc tức thời.</text>
+<text x="64" y="433" font-size="13" fill="#17243B" font-weight="600">Nội dung bài học * (mỗi đoạn một dòng)</text>
+<rect x="64" y="442" width="616" height="92" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="76" y="466" font-size="13" fill="#17243B">• Cát tuyến PQ tiến dần về tiếp tuyến khi Δx → 0. Công thức đạo hàm f′(a).</text>
+<rect x="64" y="558" width="146" height="40" rx="9" fill="#4338CA" stroke="#4338CA"/><text x="137.0" y="583.0" text-anchor="middle" font-size="13" fill="#FFFFFF" font-weight="600">Lưu bài giảng</text>
+<rect x="222" y="558" width="114" height="40" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="279.0" y="583.0" text-anchor="middle" font-size="13" fill="#17243B" font-weight="600">Xuất bản</text>
+<rect x="348" y="558" width="114" height="40" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="405.0" y="583.0" text-anchor="middle" font-size="13" fill="#17243B" font-weight="600">Xem trước</text>
+<rect x="736" y="176" width="664" height="596" rx="16" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="760" y="214" font-size="20" fill="#17243B" font-weight="700">Đồ thị nhúng (tùy chọn)</text>
+<rect x="760" y="228" width="616" height="40" rx="9" fill="#F5F7FB" stroke="#DFE5EF"/>
+<text x="778" y="253" font-size="13" fill="#17243B" font-weight="600">☑  Đính kèm đồ thị tương tác cho bài giảng này</text>
+<rect x="760" y="284" width="616" height="240" rx="12" fill="#FBFCFF" stroke="#DFE5EF"/>
+<line x1="800" y1="284" x2="800" y2="524" stroke="#E6ECF5"/>
+<line x1="840" y1="284" x2="840" y2="524" stroke="#E6ECF5"/>
+<line x1="880" y1="284" x2="880" y2="524" stroke="#E6ECF5"/>
+<line x1="920" y1="284" x2="920" y2="524" stroke="#E6ECF5"/>
+<line x1="960" y1="284" x2="960" y2="524" stroke="#E6ECF5"/>
+<line x1="1000" y1="284" x2="1000" y2="524" stroke="#E6ECF5"/>
+<line x1="1040" y1="284" x2="1040" y2="524" stroke="#E6ECF5"/>
+<line x1="1080" y1="284" x2="1080" y2="524" stroke="#E6ECF5"/>
+<line x1="1120" y1="284" x2="1120" y2="524" stroke="#E6ECF5"/>
+<line x1="1160" y1="284" x2="1160" y2="524" stroke="#E6ECF5"/>
+<line x1="1200" y1="284" x2="1200" y2="524" stroke="#E6ECF5"/>
+<line x1="1240" y1="284" x2="1240" y2="524" stroke="#E6ECF5"/>
+<line x1="1280" y1="284" x2="1280" y2="524" stroke="#E6ECF5"/>
+<line x1="1320" y1="284" x2="1320" y2="524" stroke="#E6ECF5"/>
+<line x1="1360" y1="284" x2="1360" y2="524" stroke="#E6ECF5"/>
+<line x1="760" y1="324" x2="1376" y2="324" stroke="#E6ECF5"/>
+<line x1="760" y1="364" x2="1376" y2="364" stroke="#E6ECF5"/>
+<line x1="760" y1="404" x2="1376" y2="404" stroke="#E6ECF5"/>
+<line x1="760" y1="444" x2="1376" y2="444" stroke="#E6ECF5"/>
+<line x1="760" y1="484" x2="1376" y2="484" stroke="#E6ECF5"/>
+<line x1="772" y1="456.8" x2="1364" y2="456.8" stroke="#8D9CB5" stroke-width="1.3"/>
+<line x1="1055.7" y1="296" x2="1055.7" y2="512" stroke="#8D9CB5" stroke-width="1.3"/>
+<path d="M883.2 310.0 Q1055.7 603.6 1228.2 310.0" fill="none" stroke="#4338CA" stroke-width="3"/>
+<line x1="1069.9" y1="478.1" x2="1227.9" y2="350.1" stroke="#B56813" stroke-width="2.4" stroke-dasharray="7 5"/>
+<circle cx="1141.9" cy="420.1" r="5.5" fill="#4338CA"/>
+<rect x="1334" y="296" width="30" height="28" rx="7" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="1349" y="315" text-anchor="middle" font-size="14" fill="#17243B" font-weight="700">+</text>
+<rect x="1334" y="330" width="30" height="28" rx="7" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="1349" y="349" text-anchor="middle" font-size="14" fill="#17243B" font-weight="700">−</text>
+<text x="760" y="552" font-size="12" fill="#4338CA" font-weight="600">f(x) = x²: f(1.00) = 1.000; đạo hàm f′(1.00) = 2.000. Tiếp tuyến: y = 2.00…</text>
+<rect x="1288" y="534" width="88" height="28" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="1332.0" y="553.0" text-anchor="middle" font-size="11.5" fill="#17243B" font-weight="600">↺ Đặt lại</text>
+<rect x="760" y="570" width="616" height="176" rx="10" fill="#F5F7FB" stroke="#DFE5EF"/>
+<text x="774" y="592" font-size="12" fill="#17243B" font-weight="700">▾  Thay đổi hàm số &amp; kéo tham số</text>
+<text x="774.0" y="618" font-size="11.5" fill="#5D6B82" font-weight="600">Hàm số y = f(x)</text>
+<rect x="774.0" y="626" width="188.0" height="32" rx="7" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="784.0" y="646" font-size="12" fill="#17243B">f(x) = x² ▾</text>
+<text x="974.0" y="618" font-size="11.5" fill="#5D6B82" font-weight="600">Chế độ minh họa</text>
+<rect x="974.0" y="626" width="188.0" height="32" rx="7" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="984.0" y="646" font-size="12" fill="#17243B">Đạo hàm &amp; tiếp tuyến ▾</text>
+<text x="1174.0" y="624" font-size="11.5" fill="#5D6B82" font-weight="600">Điểm tiếp xúc a</text><text x="1362.0" y="624" text-anchor="end" font-size="11.5" fill="#17243B" font-weight="700">1</text><rect x="1174.0" y="638" width="188.0" height="6" rx="3" fill="#DFE5EF"/><rect x="1174.0" y="638" width="131.6" height="6" rx="3" fill="#4338CA"/><circle cx="1305.6" cy="641" r="6" fill="#4338CA" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="774.0" y="694" font-size="11.5" fill="#5D6B82" font-weight="600">Độ lệch Δx</text><text x="962.0" y="694" text-anchor="end" font-size="11.5" fill="#17243B" font-weight="700">1</text><rect x="774.0" y="708" width="188.0" height="6" rx="3" fill="#DFE5EF"/><rect x="774.0" y="708" width="112.8" height="6" rx="3" fill="#4338CA"/><circle cx="886.8" cy="711" r="6" fill="#4338CA" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="974.0" y="694" font-size="11.5" fill="#5D6B82" font-weight="600">Số đoạn chia n</text><text x="1162.0" y="694" text-anchor="end" font-size="11.5" fill="#17243B" font-weight="700">10</text><rect x="974.0" y="708" width="188.0" height="6" rx="3" fill="#DFE5EF"/><rect x="974.0" y="708" width="47.0" height="6" rx="3" fill="#4338CA"/><circle cx="1021.0" cy="711" r="6" fill="#4338CA" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1174.0" y="694" font-size="11.5" fill="#5D6B82" font-weight="600">Phóng to</text><text x="1362.0" y="694" text-anchor="end" font-size="11.5" fill="#17243B" font-weight="700">100%</text><rect x="1174.0" y="708" width="188.0" height="6" rx="3" fill="#DFE5EF"/><rect x="1174.0" y="708" width="41.4" height="6" rx="3" fill="#4338CA"/><circle cx="1215.4" cy="711" r="6" fill="#4338CA" stroke="#FFFFFF" stroke-width="1.5"/>
+<line x1="40" y1="804" x2="1400" y2="804" stroke="#DFE5EF"/><text x="40" y="832" font-size="13" fill="#17243B" font-weight="700">∫ CalculusLab · Học hiểu, làm được.</text><text x="40" y="852" font-size="11.5" fill="#5D6B82">© Bản quyền nội dung học liệu số thuộc về TS. Nguyễn Đức Hậu (Giải tích 1) &amp; TS. Nguyễn Hữu Thọ (Giải tích 2) — Bộ môn Toán, Trường Đại học Thủy Lợi.</text><text x="1400" y="838" text-anchor="end" font-size="13" fill="#4338CA" font-weight="600">Trang chủ</text>
+</g>
+</svg>

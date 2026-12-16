@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="942" viewBox="0 0 390 942" role="img" aria-labelledby="title">
+<title id="title">Giảng viên — Soạn bài giảng — Mobile</title>
+<g font-family="Segoe UI, system-ui, Arial, sans-serif">
+<rect x="0" y="0" width="390" height="942" fill="#F5F7FB"/>
+<rect x="0" y="0" width="390" height="58" fill="#FFFFFF"/>
+<line x1="0" y1="58" x2="390" y2="58" stroke="#DFE5EF"/>
+<rect x="16" y="14" width="30" height="30" rx="8" fill="#4338CA"/>
+<text x="31" y="35" text-anchor="middle" font-size="18" fill="#FFFFFF" font-weight="700">∫</text>
+<text x="54" y="35" font-size="16" fill="#17243B" font-weight="800">CalculusLab</text>
+<rect x="194" y="13" width="46" height="32" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="217.0" y="34.0" text-anchor="middle" font-size="11" fill="#17243B" font-weight="600">TB 2</text>
+<rect x="246" y="13" width="56" height="32" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="274.0" y="34.0" text-anchor="middle" font-size="11" fill="#17243B" font-weight="600">Hồ sơ</text>
+<rect x="308" y="13" width="66" height="32" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="341.0" y="34.0" text-anchor="middle" font-size="11" fill="#17243B" font-weight="600">Menu</text>
+<text x="16" y="92" font-size="22" fill="#17243B" font-weight="800">Soạn bài giảng</text>
+<rect x="16" y="108" width="358" height="328" rx="14" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="30" y="135" font-size="13" fill="#17243B" font-weight="600">Tên bài giảng *</text>
+<rect x="30" y="144" width="330" height="34" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="42" y="168" font-size="13" fill="#17243B">Tiếp tuyến &amp; Đạo hàm</text>
+<text x="30" y="203" font-size="13" fill="#17243B" font-weight="600">Khóa học / Chương *</text>
+<rect x="30" y="212" width="330" height="34" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="42" y="236" font-size="13" fill="#17243B">Giải tích 1 · Chương 2 ▾</text>
+<text x="30" y="271" font-size="13" fill="#17243B" font-weight="600">Nội dung bài học *</text>
+<rect x="30" y="280" width="330" height="72" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="42" y="304" font-size="13" fill="#17243B">Định nghĩa đạo hàm và phương trình tiếp</text>
+<text x="42" y="324" font-size="13" fill="#17243B">tuyến.</text>
+<rect x="30" y="372" width="158" height="36" rx="9" fill="#4338CA" stroke="#4338CA"/><text x="109.0" y="395.0" text-anchor="middle" font-size="12" fill="#FFFFFF" font-weight="600">Lưu bài giảng</text>
+<rect x="198" y="372" width="162" height="36" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="279.0" y="395.0" text-anchor="middle" font-size="12" fill="#17243B" font-weight="600">Xuất bản</text>
+<rect x="16" y="452" width="358" height="404" rx="14" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="30" y="480" font-size="15" fill="#17243B" font-weight="700">Đồ thị nhúng (tùy chọn)</text>
+<text x="30" y="502" font-size="12" fill="#17243B">☑ Đính kèm đồ thị tương tác</text>
+<rect x="30" y="514" width="330" height="180" rx="12" fill="#FBFCFF" stroke="#DFE5EF"/>
+<line x1="62" y1="514" x2="62" y2="694" stroke="#E6ECF5"/>
+<line x1="94" y1="514" x2="94" y2="694" stroke="#E6ECF5"/>
+<line x1="126" y1="514" x2="126" y2="694" stroke="#E6ECF5"/>
+<line x1="158" y1="514" x2="158" y2="694" stroke="#E6ECF5"/>
+<line x1="190" y1="514" x2="190" y2="694" stroke="#E6ECF5"/>
+<line x1="222" y1="514" x2="222" y2="694" stroke="#E6ECF5"/>
+<line x1="254" y1="514" x2="254" y2="694" stroke="#E6ECF5"/>
+<line x1="286" y1="514" x2="286" y2="694" stroke="#E6ECF5"/>
+<line x1="318" y1="514" x2="318" y2="694" stroke="#E6ECF5"/>
+<line x1="350" y1="514" x2="350" y2="694" stroke="#E6ECF5"/>
+<line x1="30" y1="546" x2="360" y2="546" stroke="#E6ECF5"/>
+<line x1="30" y1="578" x2="360" y2="578" stroke="#E6ECF5"/>
+<line x1="30" y1="610" x2="360" y2="610" stroke="#E6ECF5"/>
+<line x1="30" y1="642" x2="360" y2="642" stroke="#E6ECF5"/>
+<line x1="30" y1="674" x2="360" y2="674" stroke="#E6ECF5"/>
+<line x1="42" y1="643.6" x2="348" y2="643.6" stroke="#8D9CB5" stroke-width="1.3"/>
+<line x1="188.4" y1="526" x2="188.4" y2="682" stroke="#8D9CB5" stroke-width="1.3"/>
+<path d="M96.0 540.0 Q188.4 747.2 280.8 540.0" fill="none" stroke="#4338CA" stroke-width="3"/>
+<line x1="162.6" y1="675.7" x2="320.6" y2="547.7" stroke="#B56813" stroke-width="2.4" stroke-dasharray="7 5"/>
+<circle cx="234.6" cy="617.7" r="5.5" fill="#4338CA"/>
+<rect x="318" y="526" width="30" height="28" rx="7" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="333" y="545" text-anchor="middle" font-size="14" fill="#17243B" font-weight="700">+</text>
+<rect x="318" y="560" width="30" height="28" rx="7" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="333" y="579" text-anchor="middle" font-size="14" fill="#17243B" font-weight="700">−</text>
+<text x="30" y="720" font-size="11.5" fill="#4338CA" font-weight="600">f(x) = x² · f(1) = 1.00 · f′(1) = 2.00</text>
+<rect x="284" y="704" width="76" height="24" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="322.0" y="721.0" text-anchor="middle" font-size="10.5" fill="#17243B" font-weight="600">↺ Đặt lại</text>
+<rect x="30" y="736" width="330" height="104" rx="10" fill="#F5F7FB" stroke="#DFE5EF"/>
+<text x="42" y="756" font-size="11.5" fill="#17243B" font-weight="700">▾ Thay đổi hàm số &amp; kéo tham số</text>
+<rect x="42" y="766" width="128" height="28" rx="7" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="50" y="784" font-size="10.5" fill="#17243B">f(x) = x² ▾</text>
+<rect x="178" y="766" width="170" height="28" rx="7" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="186" y="784" font-size="10.5" fill="#17243B">Đạo hàm &amp; tiếp tuyến ▾</text>
+<text x="42" y="814" font-size="11" fill="#5D6B82">Điểm tiếp xúc a = 1  ·  Δx = 1  ·  Phóng to 100%</text>
+<rect x="42" y="824" width="306" height="5" rx="3" fill="#DFE5EF"/>
+<rect x="42" y="824" width="190" height="5" rx="3" fill="#4338CA"/>
+<circle cx="232" cy="826.5" r="5" fill="#4338CA"/>
+<line x1="16" y1="878" x2="374" y2="878" stroke="#DFE5EF"/><text x="16" y="902" font-size="12" fill="#17243B" font-weight="700">∫ CalculusLab · Học hiểu, làm được.</text><text x="16" y="920" font-size="10.5" fill="#5D6B82">© Học liệu số Bộ môn Toán — Trường Đại học Thủy Lợi.</text>
+</g>
+</svg>

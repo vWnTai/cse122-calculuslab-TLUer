@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1246" viewBox="0 0 1440 1246" role="img" aria-labelledby="title">
+<title id="title">Sinh viên — Bài đã nộp — Desktop</title>
+<g font-family="Segoe UI, system-ui, Arial, sans-serif">
+<rect x="0" y="0" width="1440" height="1246" fill="#F5F7FB"/>
+<rect x="0" y="0" width="1440" height="64" fill="#FFFFFF"/>
+<line x1="0" y1="64" x2="1440" y2="64" stroke="#DFE5EF"/>
+<rect x="40" y="16" width="32" height="32" rx="9" fill="#4338CA"/>
+<text x="56" y="39" text-anchor="middle" font-size="20" fill="#FFFFFF" font-weight="700">∫</text>
+<text x="82" y="38" font-size="18" fill="#17243B" font-weight="800">CalculusLab</text>
+<rect x="204" y="20" width="77" height="24" rx="12" fill="#F5F7FB"/><text x="214" y="36" font-size="11" fill="#5D6B82" font-weight="700">Sinh viên</text>
+<text x="319" y="37" font-size="13" fill="#5D6B82" font-weight="600">Khóa học</text>
+<text x="407" y="37" font-size="13" fill="#5D6B82" font-weight="600">Bài giảng</text>
+<rect x="491" y="15" width="92" height="34" rx="8" fill="#EEEDFD"/>
+<text x="503" y="37" font-size="13" fill="#4338CA" font-weight="700">Luyện tập</text>
+<text x="599" y="37" font-size="13" fill="#5D6B82" font-weight="600">Kiểm tra</text>
+<text x="687" y="37" font-size="13" fill="#5D6B82" font-weight="600">Tiến độ</text>
+<text x="768" y="37" font-size="13" fill="#5D6B82" font-weight="600">Thẻ công thức</text>
+<text x="1084" y="37" text-anchor="end" font-size="12" fill="#5D6B82" font-weight="600">Trần Văn An</text>
+<rect x="1096" y="15" width="114" height="34" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="1153.0" y="37.0" text-anchor="middle" font-size="12" fill="#17243B" font-weight="600">Thông báo 2</text>
+<rect x="1218" y="15" width="76" height="34" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="1256.0" y="37.0" text-anchor="middle" font-size="12" fill="#17243B" font-weight="600">Hồ sơ</text>
+<rect x="1302" y="15" width="98" height="34" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="1351.0" y="37.0" text-anchor="middle" font-size="12" fill="#17243B" font-weight="600">Đăng xuất</text>
+<text x="40" y="120" font-size="28" fill="#17243B" font-weight="800">Luyện tập</text>
+<text x="40" y="146" font-size="14" fill="#5D6B82">Làm bài trực tuyến hoặc nộp ảnh bài giải trên giấy.</text>
+<rect x="40" y="166" width="380" height="40" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="56" y="191" font-size="13" fill="#17243B">Bài tập Giới hạn &amp; Tích phân cơ bản ▾</text>
+<rect x="40" y="224" width="1360" height="436" rx="16" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="64" y="262" font-size="22" fill="#17243B" font-weight="700">Bài đã nộp</text>
+<text x="64" y="284" font-size="13" fill="#5D6B82">14/12/2026 14:35</text>
+<rect x="1290" y="240" width="77" height="26" rx="13" fill="#FFF3DC"/><text x="1302" y="258" font-size="11.5" fill="#8A4B0F" font-weight="700">Chờ chấm</text>
+<rect x="64" y="302" width="644" height="96" rx="14" fill="#F5F7FB" stroke="#DFE5EF"/>
+<text x="84" y="328" font-size="12.5" fill="#5D6B82" font-weight="600">Điểm tổng</text>
+<text x="84" y="362" font-size="26" fill="#17243B" font-weight="800">Chờ chấm</text>
+<text x="84" y="384" font-size="11.5" fill="#5D6B82">Tự luận do giảng viên chấm thủ công</text>
+<rect x="732" y="302" width="644" height="96" rx="14" fill="#F5F7FB" stroke="#DFE5EF"/>
+<text x="752" y="328" font-size="12.5" fill="#5D6B82" font-weight="600">Điểm trắc nghiệm</text>
+<text x="752" y="362" font-size="26" fill="#17243B" font-weight="800">4,00</text>
+<text x="752" y="384" font-size="11.5" fill="#5D6B82">Điểm tạm thời trước khi chấm tự luận</text>
+<rect x="64" y="416" width="1312" height="68" rx="10" fill="#F5F7FB" stroke="#DFE5EF"/>
+<text x="82" y="440" font-size="13.5" fill="#17243B" font-weight="700">Câu 1. Giá trị chính xác của ∫[0..1] x² dx bằng bao nhiêu?</text>
+<text x="82" y="466" font-size="13" fill="#5D6B82">1/3</text>
+<rect x="64" y="496" width="1312" height="72" rx="10" fill="#F5F7FB" stroke="#DFE5EF"/>
+<text x="82" y="520" font-size="13.5" fill="#17243B" font-weight="700">Câu 3. Tính I = ∫[0..1] x·eˣ dx bằng phương pháp tích phân từng phần.</text>
+<text x="82" y="546" font-size="13" fill="#5D6B82">Đặt u = x, dv = eˣ dx ⇒ du = dx, v = eˣ ⇒ I = 1.</text>
+<rect x="64" y="588" width="210" height="38" rx="9" fill="#4338CA" stroke="#4338CA"/><text x="169.0" y="612.0" text-anchor="middle" font-size="13" fill="#FFFFFF" font-weight="600">Mở lời giải toàn màn hình</text>
+<rect x="286" y="588" width="126" height="38" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="349.0" y="612.0" text-anchor="middle" font-size="13" fill="#17243B" font-weight="600">Xem tiến độ</text>
+<rect x="424" y="588" width="128" height="38" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="488.0" y="612.0" text-anchor="middle" font-size="13" fill="#17243B" font-weight="600">Làm lượt mới</text>
+<rect x="40" y="684" width="1360" height="466" rx="16" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="64" y="720" font-size="20" fill="#17243B" font-weight="700">Lời giải từng bước (Tiến / Lùi)</text>
+<text x="64" y="742" font-size="13" fill="#5D6B82">Bấm Bước tiếp theo / Bước trước hoặc chọn câu hỏi để theo dõi lập luận.</text>
+<text x="64" y="766" font-size="12" fill="#17243B" font-weight="600">Chọn câu hỏi xem lời giải</text>
+<rect x="64" y="774" width="320" height="36" rx="8" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="78" y="797" font-size="12.5" fill="#17243B">Câu 3 (Tự luận) ▾</text>
+<rect x="64" y="820" width="1312" height="58" rx="10" fill="#F5F7FB" stroke="#DFE5EF"/>
+<rect x="80" y="830" width="62" height="22" rx="11" fill="#EEEDFD"/><text x="89" y="844" font-size="11" fill="#4338CA" font-weight="700">Tự luận</text>
+<rect x="150" y="830" width="81" height="22" rx="11" fill="#FFFFFF"/><text x="159" y="844" font-size="11" fill="#17243B" font-weight="700">Bước 1 / 4</text>
+<text x="80" y="868" font-size="13" fill="#17243B" font-weight="600">Câu 3: Tính I = ∫[0..1] x·eˣ dx bằng phương pháp tích phân từng phần.</text>
+<rect x="64" y="890" width="1312" height="7" rx="4" fill="#DFE5EF"/>
+<rect x="64" y="890" width="328" height="7" rx="4" fill="#4338CA"/>
+<rect x="64" y="908" width="1312" height="54" rx="10" fill="#EEEDFD" stroke="#4338CA"/>
+<rect x="64" y="908" width="5" height="54" fill="#4338CA"/>
+<text x="82" y="929" font-size="13.5" fill="#4338CA" font-weight="700">Bước 1: Đặt biến u và vi phân dv</text>
+<text x="82" y="950" font-size="12.5" fill="#5D6B82">Theo thứ tự ưu tiên chọn u (Loga – Đa thức – Lượng giác – Mũ), đặt u = x và dv = eˣ dx.</text>
+<rect x="1293" y="923" width="71" height="24" rx="12" fill="#4338CA"/><text x="1303" y="939" font-size="11" fill="#FFFFFF" font-weight="700">Đang xem</text>
+<rect x="64" y="970" width="1312" height="54" rx="10" fill="#F5F7FB" stroke="#DFE5EF"/>
+<rect x="64" y="970" width="5" height="54" fill="#DFE5EF"/>
+<text x="82" y="991" font-size="13.5" fill="#17243B" font-weight="700">Bước 2: Tính đạo hàm du và nguyên hàm v</text>
+<text x="82" y="1012" font-size="12.5" fill="#5D6B82">Lấy vi phân được du = dx; lấy nguyên hàm của dv = eˣ dx được v = eˣ.</text>
+<rect x="1255" y="985" width="109" height="24" rx="12" fill="#FFFFFF"/><text x="1265" y="1001" font-size="11" fill="#5D6B82" font-weight="700">Bước tiếp theo</text>
+<rect x="64" y="1032" width="1312" height="54" rx="10" fill="#F5F7FB" stroke="#DFE5EF"/>
+<rect x="64" y="1032" width="5" height="54" fill="#DFE5EF"/>
+<text x="82" y="1053" font-size="13.5" fill="#17243B" font-weight="700">Bước 3: Áp dụng công thức tích phân từng phần</text>
+<text x="82" y="1074" font-size="12.5" fill="#5D6B82">Bấm “Bước tiếp theo” để mở lập luận bước này.</text>
+<rect x="1255" y="1047" width="109" height="24" rx="12" fill="#FFFFFF"/><text x="1265" y="1063" font-size="11" fill="#5D6B82" font-weight="700">Bước tiếp theo</text>
+<rect x="64" y="1100" width="134" height="36" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="131.0" y="1123.0" text-anchor="middle" font-size="12.5" fill="#17243B" font-weight="600">← Bước trước</text>
+<rect x="210" y="1100" width="152" height="36" rx="9" fill="#4338CA" stroke="#4338CA"/><text x="286.0" y="1123.0" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="600">Bước tiếp theo →</text>
+<line x1="40" y1="1176" x2="1400" y2="1176" stroke="#DFE5EF"/><text x="40" y="1204" font-size="13" fill="#17243B" font-weight="700">∫ CalculusLab · Học hiểu, làm được.</text><text x="40" y="1224" font-size="11.5" fill="#5D6B82">© Bản quyền nội dung học liệu số thuộc về TS. Nguyễn Đức Hậu (Giải tích 1) &amp; TS. Nguyễn Hữu Thọ (Giải tích 2) — Bộ môn Toán, Trường Đại học Thủy Lợi.</text><text x="1400" y="1210" text-anchor="end" font-size="13" fill="#4338CA" font-weight="600">Trang chủ</text>
+</g>
+</svg>

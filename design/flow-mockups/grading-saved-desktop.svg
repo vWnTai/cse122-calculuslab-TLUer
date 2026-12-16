@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="510" viewBox="0 0 1440 510" role="img" aria-labelledby="title">
+<title id="title">Giảng viên — Bài làm của Trần Văn An — Desktop</title>
+<g font-family="Segoe UI, system-ui, Arial, sans-serif">
+<rect x="0" y="0" width="1440" height="510" fill="#F5F7FB"/>
+<rect x="0" y="0" width="1440" height="64" fill="#FFFFFF"/>
+<line x1="0" y1="64" x2="1440" y2="64" stroke="#DFE5EF"/>
+<rect x="40" y="16" width="32" height="32" rx="9" fill="#4338CA"/>
+<text x="56" y="39" text-anchor="middle" font-size="20" fill="#FFFFFF" font-weight="700">∫</text>
+<text x="82" y="38" font-size="18" fill="#17243B" font-weight="800">CalculusLab</text>
+<rect x="204" y="20" width="83" height="24" rx="12" fill="#F5F7FB"/><text x="214" y="36" font-size="11" fill="#5D6B82" font-weight="700">Giảng viên</text>
+<text x="325" y="37" font-size="13" fill="#5D6B82" font-weight="600">Bài giảng</text>
+<text x="421" y="37" font-size="13" fill="#5D6B82" font-weight="600">Bài tập &amp; đề</text>
+<text x="540" y="37" font-size="13" fill="#5D6B82" font-weight="600">Ngân hàng câu hỏi</text>
+<rect x="685" y="15" width="84" height="34" rx="8" fill="#EEEDFD"/>
+<text x="697" y="37" font-size="13" fill="#4338CA" font-weight="700">Chấm bài</text>
+<text x="785" y="37" font-size="13" fill="#5D6B82" font-weight="600">Thống kê lớp</text>
+<text x="1084" y="37" text-anchor="end" font-size="12" fill="#5D6B82" font-weight="600">TS. Nguyễn Đức Hậu</text>
+<rect x="1096" y="15" width="114" height="34" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="1153.0" y="37.0" text-anchor="middle" font-size="12" fill="#17243B" font-weight="600">Thông báo 2</text>
+<rect x="1218" y="15" width="76" height="34" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="1256.0" y="37.0" text-anchor="middle" font-size="12" fill="#17243B" font-weight="600">Hồ sơ</text>
+<rect x="1302" y="15" width="98" height="34" rx="9" fill="#FFFFFF" stroke="#DFE5EF"/><text x="1351.0" y="37.0" text-anchor="middle" font-size="12" fill="#17243B" font-weight="600">Đăng xuất</text>
+<text x="40" y="120" font-size="28" fill="#17243B" font-weight="800">Bài làm của Trần Văn An</text>
+<text x="40" y="146" font-size="14" fill="#5D6B82">Đã lưu điểm 8,5 / 10 và gửi thông báo tới sinh viên.</text>
+<rect x="1210" y="100" width="190" height="40" rx="9" fill="#4338CA" stroke="#4338CA"/><text x="1305.0" y="125.0" text-anchor="middle" font-size="13" fill="#FFFFFF" font-weight="600">Về danh sách</text>
+<rect x="40" y="172" width="1360" height="230" rx="16" fill="#FFFFFF" stroke="#DFE5EF"/>
+<text x="64" y="208" font-size="19" fill="#17243B" font-weight="700">Kết quả chấm đã lưu</text>
+<rect x="64" y="226" width="140" height="24" rx="12" fill="#E8F5EE"/><text x="74" y="242" font-size="11.5" fill="#146C52" font-weight="700">Đã chấm · 8,5 / 10</text>
+<text x="64" y="276" font-size="13.5" fill="#5D6B82">Điểm trắc nghiệm: 4,0 / 10 · Điểm tự luận: 4,5 / 6,0 · Tổng điểm: 8,5 / 10.</text>
+<text x="64" y="304" font-size="13.5" fill="#5D6B82">Nhận xét đã gửi: Đặt biến u, dv chính xác, trình bày sạch sẽ.</text>
+<rect x="64" y="324" width="210.5" height="38" rx="9" fill="#4338CA" stroke="#4338CA"/><text x="169.2" y="348.0" text-anchor="middle" font-size="13" fill="#FFFFFF" font-weight="600">Về danh sách chấm bài</text>
+<line x1="40" y1="438" x2="1400" y2="438" stroke="#DFE5EF"/><text x="40" y="466" font-size="13" fill="#17243B" font-weight="700">∫ CalculusLab · Học hiểu, làm được.</text><text x="40" y="486" font-size="11.5" fill="#5D6B82">© Bản quyền nội dung học liệu số thuộc về TS. Nguyễn Đức Hậu (Giải tích 1) &amp; TS. Nguyễn Hữu Thọ (Giải tích 2) — Bộ môn Toán, Trường Đại học Thủy Lợi.</text><text x="1400" y="472" text-anchor="end" font-size="13" fill="#4338CA" font-weight="600">Trang chủ</text>
+</g>
+</svg>
