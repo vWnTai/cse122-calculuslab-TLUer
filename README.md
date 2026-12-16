@@ -344,7 +344,7 @@ Thang điểm có thể được giảng viên điều chỉnh theo học kỳ.
 | --- | --- |
 | GitHub | Chưa bổ sung liên kết kho từ xa |
 | Website demo | Chưa triển khai |
-| Figma/Canva | Chưa bổ sung |
+| Figma/Canva | [CalculusLab — CSE122 (Figma)](https://www.figma.com/design/5BXT77TaozMsCn3yjxPcMJ) |
 | Trello/Jira/Notion | Chưa bổ sung |
 | Thư mục video OBS | Chưa bổ sung |
 

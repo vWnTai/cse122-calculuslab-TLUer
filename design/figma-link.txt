@@ -1,0 +1,16 @@
+Figma Design File — CalculusLab (CSE122)
+URL: https://www.figma.com/design/5BXT77TaozMsCn3yjxPcMJ
+
+Cấu trúc 3 Page (tối ưu gói Figma Starter — chia rõ theo từng sinh viên để quay OBS):
+- Page 1: 00 Design System & Flows
+  + Design System Foundations (Variables, Text Styles, Effect Styles, Button/Badge/Input/Metric/Header/Footer Components)
+  + 01 Sitemap — 24 Màn Hình CalculusLab
+  + 02 User Flows — 3 Luồng Nghiệp Vụ End-to-End (SV1, SV2, SV3)
+  + 03 Interface States — Tải / Rỗng / Lỗi / Vô hiệu hóa
+- Page 2: 01 Guest & Student (SV1 — CHUNG)
+  + CHUNG-01 (index.html) → CHUNG-08 (flashcards.html) — Desktop 1440px & Mobile 390px + Trạng thái Bài đã nộp
+- Page 3: 02 Teacher (SV2) & Admin/Auth (SV3)
+  + Khu vực trên — SV2 NGUYEN PHUONG CHINH: CHINH-01 (lesson-editor.html) → CHINH-06 (notifications.html)
+  + Khu vực dưới — SV3 NGUYEN VAN TAI: TAI-01 (admin-dashboard.html) → TAI-10 (404.html)
+
+Lưu ý chia sẻ nhóm: Mở file trên Figma → bấm nút Share → đặt quyền "Anyone with the link can view" (hoặc mời 2 thành viên còn lại quyền "Can edit").
