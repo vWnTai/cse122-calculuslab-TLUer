@@ -321,23 +321,32 @@ test('teacher cannot modify another teacher course; deadlines and invalid answer
         });
     }, /quyền/);
 
-    loginAs('student');
-
-    const openAssignment = api.list('assignments').find((item) => {
-        return (
-            api.enrolled(item.courseId) &&
-            item.status === 'open' &&
-            !api.submissionsFor('assignment', item.id).length
-        );
+    const template = api.list('assignments').find((item) => {
+        return api.get('courses', item.courseId)?.instructorId === api.current().id;
+    });
+    assert(template);
+    const openAssignment = api.targetSave('assignment', {
+        ...template,
+        title: 'Kiểm thử bài đang mở',
+        status: 'open',
+        dueAt: new Date(Date.now() + 60 * 60 * 1000).toISOString()
+    });
+    const expiredAssignment = api.targetSave('assignment', {
+        ...template,
+        title: 'Kiểm thử bài hết hạn',
+        status: 'open',
+        dueAt: new Date(Date.now() - 60 * 60 * 1000).toISOString()
     });
 
-    if (openAssignment) {
-        const draft = api.begin('assignment', openAssignment.id);
+    loginAs('student');
+    assert.throws(() => {
+        api.begin('assignment', expiredAssignment.id);
+    }, /hết hạn/);
 
-        assert.throws(() => {
-            api.submit(draft.id, {}, []);
-        }, /trả lời đủ/);
-    }
+    const draft = api.begin('assignment', openAssignment.id);
+    assert.throws(() => {
+        api.submit(draft.id, {}, []);
+    }, /trả lời đủ/);
 });
 
 test('grading never exceeds 10 points even if question bank weights change after submission', () => {
